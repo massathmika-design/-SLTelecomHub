@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SL Telecom Hub — ශ්‍රී ලංකා ටෙලිකොම් පැකේජ් එකතුව (2026/27)</title>
-  <!-- Google Fonts: Noto Sans Sinhala & Plus Jakarta Sans -->
+  <title>SL Telecom Hub (2026/27 Verified Edition) — ශ්‍රී ලංකා ටෙලිකොම් පැකේජ් එකතුව</title>
+  <!-- Google Fonts: Noto Sans Sinhala & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Sinhala:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -16,15 +16,16 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Noto Sans Sinhala"', '"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Noto Sans Sinhala"', '"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
           },
           colors: {
-            dialog: '#E40046',
-            slt: '#0056A6',
+            dialog: '#C8102E',
+            dialogtv: '#8B1D41',
+            slt: '#005EB8',
             mobitel: '#00A859',
-            hutch: '#FF6B00',
+            peotv: '#00338D',
+            hutch: '#FF6600',
             airtel: '#ED1C24',
-            peotv: '#6D28D9',
           }
         }
       }
@@ -32,13 +33,13 @@
   </script>
   <style>
     html { scroll-behavior: smooth; }
-    body { font-family: 'Noto Sans Sinhala', 'Plus Jakarta Sans', sans-serif; }
+    body { font-family: 'Noto Sans Sinhala', 'Inter', system-ui, -apple-system, sans-serif; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .card-hover { transition: transform 0.18s ease, box-shadow 0.18s ease; }
     .card-hover:hover { transform: translateY(-2px); }
 
-    /* Subtle Full-Screen Diagonal Watermark: Shehan Sathmika */
+    /* Subtle Full-Viewport Repeating Diagonal Watermark: Shehan Sathmika */
     .shehan-watermark {
       position: fixed;
       inset: 0;
@@ -47,52 +48,57 @@
       -webkit-user-select: none;
       z-index: 9999;
       background-repeat: repeat;
-      background-size: 280px 180px;
-      opacity: 0.055;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='180' viewBox='0 0 280 180'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%230f172a' font-family='Plus Jakarta Sans, Arial, sans-serif' font-size='18' font-weight='700' letter-spacing='1.5' transform='rotate(-28 140 90)'%3EShehan Sathmika%3C/text%3E%3C/svg%3E");
+      background-size: 270px 175px;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='175' viewBox='0 0 270 175'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%230f172a' font-family='Inter, Arial, sans-serif' font-size='17' font-weight='700' letter-spacing='1.4' transform='rotate(-28 135 87.5)'%3EShehan Sathmika%3C/text%3E%3C/svg%3E");
     }
     html.dark .shehan-watermark {
-      opacity: 0.065;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='180' viewBox='0 0 280 180'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Plus Jakarta Sans, Arial, sans-serif' font-size='18' font-weight='700' letter-spacing='1.5' transform='rotate(-28 140 90)'%3EShehan Sathmika%3C/text%3E%3C/svg%3E");
+      opacity: 0.05;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='270' height='175' viewBox='0 0 270 175'%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Inter, Arial, sans-serif' font-size='17' font-weight='700' letter-spacing='1.4' transform='rotate(-28 135 87.5)'%3EShehan Sathmika%3C/text%3E%3C/svg%3E");
     }
 
     @keyframes slideUp {
       from { transform: translateY(100%); opacity: 0; }
       to { transform: translateY(0); opacity: 1; }
     }
-    .animate-slide-up { animation: slideUp 0.25s ease-out forwards; }
+    .animate-slide-up { animation: slideUp 0.22s ease-out forwards; }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
 
-  <!-- Full-Screen Non-Interactive Subtle Watermark -->
+  <!-- Full-Viewport Non-Interactive Subtle Watermark -->
   <div class="shehan-watermark" aria-hidden="true"></div>
 
-  <!-- Top Navigation Header -->
-  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+  <!-- Sticky Glassmorphic Header -->
+  <header class="sticky top-0 z-40 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 gap-3">
         <!-- Brand Logo -->
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-rose-600 flex items-center justify-center text-white font-extrabold text-lg shadow-md shrink-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-[#005EB8] via-[#8B1D41] to-[#ED1C24] flex items-center justify-center text-white font-extrabold text-base shadow-md shrink-0">
             SL
           </div>
           <div class="truncate">
-            <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight truncate">
-              SL Telecom Hub
-            </h1>
+            <div class="flex items-center gap-1.5">
+              <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight truncate">
+                SL Telecom Hub
+              </h1>
+              <span class="hidden sm:inline-block px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300">
+                2026/27 Verified
+              </span>
+            </div>
             <p id="header-subtitle" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">
-              ශ්‍රී ලංකා ටෙලිකොම් පැකේජ් එකතුව (2026/27)
+              ශ්‍රී ලංකා ටෙලිකොම් හා TV පැකේජ් එකතුව (Verified Dec 2026 / Jan 2027)
             </p>
           </div>
         </div>
 
-        <!-- Utility Actions -->
+        <!-- Utility Buttons -->
         <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <!-- USSD Codes Button -->
+          <!-- USSD & Hotlines Button -->
           <button onclick="openUssdModal()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition">
             <svg class="w-4 h-4 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-            <span id="btn-ussd-text" class="hidden sm:inline">USSD කේත</span>
+            <span id="btn-ussd-text" class="hidden sm:inline">USSD / Hotlines</span>
           </button>
 
           <!-- Tax Calculator Button -->
@@ -117,18 +123,19 @@
   </header>
 
   <!-- Main Content -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-28">
-    <!-- Search & Filter Control Panel -->
-    <section class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-4 sm:p-6 mb-6">
-      <!-- Search Bar + Tax Toggle Row -->
-      <div class="flex flex-col lg:flex-row gap-4 items-stretch lg:items-center justify-between mb-5">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 pb-28">
+
+    <!-- Filter & Search Control Panel -->
+    <section class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 p-4 sm:p-5 mb-5 space-y-4">
+      <!-- Row 1: Search Bar + Tax-Inclusive Toggle -->
+      <div class="flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
         <div class="relative flex-1">
           <svg class="w-5 h-5 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
           <input
             type="text"
             id="search-input"
             oninput="handleSearch(this.value)"
-            placeholder="පැකේජ් නම, මිල (999, 5900), USSD (#678#), PEOTV, Dialog TV, Fibre සොයන්න..."
+            placeholder="පැකේජ් නම, මිල (988, 1188, 1495), USSD (*550#), TRC කේතය, Youth, Fibre, PEOTV සොයන්න..."
             class="w-full pl-11 pr-10 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-blue-500 dark:text-white transition"
           />
           <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1">
@@ -136,58 +143,75 @@
           </button>
         </div>
 
-        <!-- Show Est. Tax-Inclusive Price Toggle -->
-        <label class="flex items-center justify-between sm:justify-start gap-3 px-4 py-2.5 rounded-xl bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/60 cursor-pointer select-none shrink-0">
+        <!-- Show Tax-Inclusive Price Toggle -->
+        <label class="flex items-center justify-between sm:justify-start gap-3 px-4 py-2.5 rounded-xl bg-amber-50/90 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/60 cursor-pointer select-none shrink-0">
           <div class="flex flex-col">
-            <span id="tax-toggle-label" class="text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-300">බදු ඇතුළත් මිල පෙන්වන්න</span>
-            <span id="tax-toggle-sub" class="text-[11px] text-amber-700 dark:text-amber-400/80">+ Tax පැකේජ් සඳහා (23.5% / 42.5% බදු)</span>
+            <span id="tax-toggle-label" class="text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-300">බදු ඇතුළත් මිල (+Tax) පෙන්වන්න</span>
+            <span id="tax-toggle-sub" class="text-[11px] text-amber-700 dark:text-amber-400/80">Broadband ~23.5% | Voice/TV ~42.6%</span>
           </div>
           <div class="relative inline-flex items-center">
             <input type="checkbox" id="tax-toggle" onchange="toggleTaxDisplay()" class="sr-only peer" />
-            <div class="w-11 h-6 bg-slate-300 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-amber-500"></div>
+            <div class="w-11 h-6 bg-slate-300 dark:bg-slate-700 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-amber-500"></div>
           </div>
         </label>
       </div>
 
-      <!-- Top-Level Service Category Tabs -->
-      <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-3 border-b border-slate-100 dark:border-slate-800" id="category-tabs">
-        <!-- Populated by JS -->
+      <!-- Row 2: Main Category Tabs + Billing Type Toggle -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0" id="category-tabs"></div>
+        <div class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-1 rounded-xl self-start md:self-auto" id="billing-pills"></div>
       </div>
 
-      <!-- Dedicated Billing Type Sub-Filter Pills (Prepaid vs Postpaid) -->
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
-        <div class="flex items-center gap-2 flex-wrap" id="billing-pills">
-          <!-- Populated by JS -->
-        </div>
-
-        <!-- Sort Dropdown -->
-        <div class="flex items-center gap-2 w-full sm:w-auto">
-          <select id="sort-select" onchange="handleSort(this.value)" class="w-full sm:w-auto px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <!-- Populated by JS -->
-          </select>
-        </div>
+      <!-- Row 3: Operator Pills + Sort Dropdown -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+        <div class="flex flex-wrap items-center gap-2" id="operator-chips"></div>
+        <select id="sort-select" onchange="handleSort(this.value)" class="w-full sm:w-auto px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"></select>
       </div>
 
-      <!-- Operator Filter Pills -->
-      <div class="flex flex-wrap items-center gap-2" id="operator-chips">
-        <!-- Populated by JS -->
-      </div>
+      <!-- Row 4: Sub-Category Filter Chips -->
+      <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-2 border-t border-slate-100 dark:border-slate-800" id="subcategory-chips"></div>
     </section>
 
-    <!-- Results Count & Reset -->
-    <div class="flex items-center justify-between mb-4 px-1">
-      <p id="results-count" class="text-sm font-semibold text-slate-600 dark:text-slate-400">
-        පැකේජ් 0 ක් හමුවිය
-      </p>
-      <button id="reset-filters-btn" onclick="resetAllFilters()" class="hidden text-xs sm:text-sm font-semibold text-blue-600 dark:text-blue-400 hover:underline">
+    <!-- Dedicated Airtel SIM Activation Date Filter Bar (Visible when Airtel is selected) -->
+    <section id="airtel-info-banner" class="hidden mb-5 p-4 sm:p-5 rounded-2xl bg-red-50/90 dark:bg-red-950/35 border border-red-200 dark:border-red-800/70 space-y-3.5 shadow-sm">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <div class="w-9 h-9 rounded-xl bg-[#ED1C24] text-white flex items-center justify-center font-extrabold text-sm shrink-0 shadow-sm">SIM</div>
+          <div>
+            <h3 id="airtel-banner-title" class="text-sm font-extrabold text-red-900 dark:text-red-200">Airtel SIM සක්‍රිය කළ දිනය අනුව පැකේජ් වෙන්කර බලන්න</h3>
+            <p id="airtel-banner-desc" class="text-xs text-red-800 dark:text-red-300/90 mt-0.5 leading-relaxed">
+              ඔබේ SIM එක 2024 අගෝස්තු 29ට පෙර සක්‍රිය කළ එකක්දැයි පරීක්ෂා කිරීමට *755# අමතන්න.
+            </p>
+          </div>
+        </div>
+        <a href="tel:*755%23" id="airtel-check-btn" class="px-3.5 py-2 rounded-xl bg-[#ED1C24] hover:opacity-90 text-white text-xs font-extrabold whitespace-nowrap shadow-sm shrink-0 transition">
+          📞 Check *755#
+        </a>
+      </div>
+      <!-- 3 Selectable Airtel SIM Era Tabs -->
+      <div id="airtel-era-tabs" class="flex flex-wrap items-center gap-2 pt-2.5 border-t border-red-200/70 dark:border-red-800/60"></div>
+    </section>
+
+    <!-- Live Stats Counter & Reset Bar -->
+    <div class="flex flex-wrap items-center justify-between gap-2 mb-4 px-1">
+      <div class="flex items-center gap-2 flex-wrap">
+        <span id="results-count" class="text-sm font-extrabold text-slate-800 dark:text-slate-200">පැකේජ් 0 ක් හමුවිය</span>
+        <span id="total-badge" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-blue-100 text-blue-800 dark:bg-blue-950/60 dark:text-blue-300"></span>
+      </div>
+      <button id="reset-filters-btn" onclick="resetAllFilters()" class="hidden text-xs sm:text-sm font-bold text-blue-600 dark:text-blue-400 hover:underline">
         පෙරහන් ඉවත් කරන්න
       </button>
     </div>
 
     <!-- Package Cards Grid -->
-    <section id="packages-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-      <!-- Populated by JS -->
-    </section>
+    <section id="packages-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></section>
+
+    <!-- Load More Pagination Button -->
+    <div id="load-more-wrap" class="hidden text-center mt-8">
+      <button onclick="loadMorePackages()" id="load-more-btn" class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-white dark:hover:bg-slate-200 text-white dark:text-slate-900 text-sm font-extrabold shadow-md transition">
+        තවත් පැකේජ් පෙන්වන්න
+      </button>
+    </div>
 
     <!-- Empty State -->
     <div id="empty-state" class="hidden text-center py-16 px-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
@@ -202,27 +226,25 @@
     </div>
   </main>
 
-  <!-- Footer with Attribution & Disclaimer -->
+  <!-- Footer -->
   <footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-8 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
         <div>
           <p class="text-sm font-extrabold text-slate-900 dark:text-white">
-            SL Telecom Hub — 2026/2027 Sri Lanka Package Guide
-          </p>
-          <p class="text-xs font-bold text-indigo-600 dark:text-indigo-400 mt-1">
-            Designed &amp; Maintained by Shehan Sathmika
+            Created &amp; Maintained by Shehan Sathmika &bull; Data Verified Dec 2026 / Jan 2027
           </p>
           <p id="footer-disclaimer" class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 max-w-3xl leading-relaxed">
-            වැදගත් සටහන: දුරකථන ගාස්තු, නාලිකා ලැයිස්තු, FUP නීති සහ TRCSL බදු අනුපාත කාලීනව වෙනස් විය හැක. පැකේජයක් සක්‍රිය කිරීමට පෙර MyDialog, SLT-Mobitel SelfCare, MySLT, Hutch App හෝ MyAirtel හරහා නිවැරදි ගාස්තුව තහවුරු කරගන්න.
+            වැදගත් සටහන: සියලුම පැකේජ් විස්තර 2026 දෙසැම්බර් / 2027 ජනවාරි නිල දත්ත සහ TRC අනුමැතීන් මත පදනම් වේ. ගාස්තු, FUP නීති සහ බදු කාලීනව වෙනස් විය හැකි බැවින් සක්‍රිය කිරීමට පෙර නිල App හෝ USSD කේතය හරහා තහවුරු කරගන්න.
           </p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <span class="w-3 h-3 rounded-full bg-dialog" title="Dialog"></span>
           <span class="w-3 h-3 rounded-full bg-slt" title="SLT-Mobitel"></span>
-          <span class="w-3 h-3 rounded-full bg-peotv" title="SLT PEOTV"></span>
+          <span class="w-3 h-3 rounded-full bg-mobitel" title="Mobitel"></span>
           <span class="w-3 h-3 rounded-full bg-hutch" title="Hutch"></span>
           <span class="w-3 h-3 rounded-full bg-airtel" title="Airtel"></span>
+          <span class="w-3 h-3 rounded-full bg-peotv" title="PEOTV"></span>
         </div>
       </div>
     </div>
@@ -233,12 +255,8 @@
     <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
       <div class="flex items-center gap-2 flex-wrap justify-center sm:justify-start" id="compare-bar-items"></div>
       <div class="flex items-center gap-2 shrink-0">
-        <button onclick="clearCompare()" id="compare-clear-btn" class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-700 hover:bg-slate-600 text-slate-200 transition">
-          ඉවත් කරන්න
-        </button>
-        <button onclick="openCompareModal()" id="compare-open-btn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-500 text-white shadow-md transition">
-          සංසන්දනය කරන්න
-        </button>
+        <button onclick="clearCompare()" id="compare-clear-btn" class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-700 hover:bg-slate-600 text-slate-200 transition">ඉවත් කරන්න</button>
+        <button onclick="openCompareModal()" id="compare-open-btn" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-blue-600 hover:bg-blue-500 text-white shadow-md transition">සංසන්දනය කරන්න</button>
       </div>
     </div>
   </div>
@@ -250,12 +268,9 @@
       <div id="details-modal-body" class="p-5 overflow-y-auto space-y-4 text-sm"></div>
       <div class="p-4 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-800 flex items-center justify-end gap-2">
         <button onclick="copyPackageById(state.currentDetailId)" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold transition">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
           <span id="copy-btn-text">WhatsApp කොපි කරන්න</span>
         </button>
-        <button onclick="closeModal('details-modal')" id="details-close-btn" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-100 text-xs sm:text-sm font-semibold transition">
-          වසන්න
-        </button>
+        <button onclick="closeModal('details-modal')" id="details-close-btn" class="px-4 py-2.5 rounded-xl bg-slate-200 hover:bg-slate-300 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-100 text-xs sm:text-sm font-semibold transition">වසන්න</button>
       </div>
     </div>
   </div>
@@ -286,7 +301,7 @@
     </div>
   </div>
 
-  <!-- Tax Calculator Modal -->
+  <!-- Tax Calculator Modal (Forward & Reverse) -->
   <div id="tax-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm" onclick="closeModalOnBackdrop(event, 'tax-modal')">
     <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 w-full max-w-md overflow-hidden">
       <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
@@ -296,33 +311,43 @@
         </button>
       </div>
       <div class="p-5 space-y-4">
+        <!-- Mode Toggle: Forward vs Reverse -->
+        <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-slate-100 dark:bg-slate-800">
+          <button id="calc-mode-fwd" onclick="setCalcMode('forward')" class="py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm transition">
+            + Tax ගණනය (Forward)
+          </button>
+          <button id="calc-mode-rev" onclick="setCalcMode('reverse')" class="py-2 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition">
+            මූලික මිල සෙවීම (Reverse)
+          </button>
+        </div>
+
         <div>
           <label id="calc-price-label" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">මූලික පැකේජ් මිල (රු. - බදු රහිත)</label>
-          <input type="number" id="calc-base-price" value="5900" min="0" oninput="calculateTax()" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-lg font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          <input type="number" id="calc-base-price" value="2500" min="0" oninput="calculateTax()" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-lg font-bold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500" />
         </div>
         <div>
           <label id="calc-type-label" class="block text-xs font-bold text-slate-600 dark:text-slate-300 mb-1.5">සේවා වර්ගය තෝරන්න</label>
           <select id="calc-service-type" onchange="calculateTax()" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
             <option value="0.235">Broadband / Data Only (~23.5% Tax)</option>
-            <option value="0.425">Mobile Voice / Dialog TV / PEOTV (~42.5% Est. Tax)</option>
+            <option value="0.426">Mobile Voice / Postpaid / Pay TV (~42.6% Tax)</option>
           </select>
         </div>
         <div class="p-4 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/60 space-y-2">
           <div class="flex justify-between text-xs text-slate-600 dark:text-slate-300">
-            <span id="calc-res-base-lbl">මූලික ගාස්තුව:</span>
-            <span id="calc-res-base" class="font-semibold">Rs. 5,900</span>
+            <span id="calc-res-base-lbl">මූලික ගාස්තුව (Base):</span>
+            <span id="calc-res-base" class="font-semibold">Rs. 2,500</span>
           </div>
           <div class="flex justify-between text-xs text-slate-600 dark:text-slate-300">
-            <span id="calc-res-tax-lbl">ඇස්තමේන්තුගත බදු:</span>
-            <span id="calc-res-tax" class="font-semibold text-amber-600 dark:text-amber-400">+ Rs. 1,387</span>
+            <span id="calc-res-tax-lbl">ඇස්තමේන්තුගත බදු (Tax):</span>
+            <span id="calc-res-tax" class="font-semibold text-amber-600 dark:text-amber-400">+ Rs. 588</span>
           </div>
           <div class="pt-2 border-t border-blue-200 dark:border-blue-800 flex justify-between items-center">
-            <span id="calc-res-total-lbl" class="text-sm font-bold text-slate-800 dark:text-white">අවසාන මාසික බිල (ආසන්න):</span>
-            <span id="calc-res-total" class="text-xl font-extrabold text-blue-700 dark:text-blue-400">Rs. 7,287</span>
+            <span id="calc-res-total-lbl" class="text-sm font-bold text-slate-800 dark:text-white">අවසාන බිල (Tax Incl.):</span>
+            <span id="calc-res-total" class="text-xl font-extrabold text-blue-700 dark:text-blue-400">Rs. 3,088</span>
           </div>
         </div>
         <p id="calc-note" class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
-          සටහන: ශ්‍රී ලංකාවේ Broadband/Data සඳහා ~23.5% ක් ද, Mobile Voice/Postpaid සහ Pay TV සඳහා ~42.5% ක් ද ආසන්න වශයෙන් රජයේ බදු (VAT, SSCL, Telecom Levy) එකතු වේ.
+          සටහන: ශ්‍රී ලංකාවේ Broadband/Data සඳහා ~23.5% ක් ද, Mobile Voice/Postpaid සහ Pay TV සඳහා ~42.6% ක් ද ආසන්න වශයෙන් රජයේ බදු (VAT, SSCL, Telecom Levy) අදාළ වේ.
         </p>
       </div>
     </div>
@@ -336,146 +361,289 @@
 
   <script>
     // =========================================================================
-    // 1. COMPREHENSIVE 2026/2027 SRI LANKA TELECOM, BROADBAND & TV DATASET
+    // 1. VERIFIED 2026/2027 SRI LANKA TELECOM & TV DATABASE (EXACT 153 PLANS)
     // =========================================================================
-    // taxRate: 0.235 for Broadband/Data, 0.425 for Voice/TV (when taxIncluded === false)
+    let _pid = 1;
+    function p(operator, category, subCategory, billing, name, price, taxIncluded, data, voice, validity, ussd, trc, notes, extra = {}) {
+      const taxRate = (category === 'Broadband' || subCategory === 'Anytime Data') ? 0.235 : 0.426;
+      return {
+        id: 'pkg-' + (_pid++),
+        operator, category, subCategory, billing, name,
+        price, // numeric for sorting (0 if variable/standard)
+        priceLabel: extra.priceLabel || null,
+        taxIncluded, taxRate,
+        exactTaxIncl: extra.exactTaxIncl || null,
+        data, voice, validity, ussd, trc: trc || '',
+        notes,
+        badge: extra.badge || '',
+        airtelSimEra: extra.airtelSimEra || null,
+        popular: !!extra.popular,
+        valueScore: extra.valueScore || (extra.popular ? 10 : 5)
+      };
+    }
+
     const PACKAGES = [
-      // ================== A. MOBILE PREPAID & POSTPAID ==================
-      // --- Dialog Mobile Prepaid ---
-      { id: 'd-m-pre-1', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Fun Blaster 129', price: 129, taxIncluded: true, data: 'Unlimited WhatsApp, FB & YouTube (7 Days)', voice: 'Data Only', validity: '7 Days', ussd: '#678#', activationNote: 'Dial #678# → Data / Reload Rs. 129', tags: ['Social'], popular: false, notes: 'SD 360p streaming for YouTube & social apps.' },
-      { id: 'd-m-pre-2', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Fun Blaster 217', price: 217, taxIncluded: true, data: 'Unlimited FB, WhatsApp, Instagram, YouTube (14 Days)', voice: 'Data Only', validity: '14 Days', ussd: '#678#', activationNote: 'Dial #678# → Social / Reload Rs. 217', tags: ['Social'], popular: false, notes: '2-week unlimited social & YouTube pack.' },
-      { id: 'd-m-pre-3', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Fun Blaster 447', price: 447, taxIncluded: true, data: 'Unlimited FB, WhatsApp, IG, TikTok & YouTube (30 Days)', voice: 'Data Only', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Social / Reload Rs. 447', tags: ['Popular', 'Social'], popular: true, notes: 'Monthly unlimited social media & video streaming pack.' },
-      { id: 'd-m-pre-4', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Work & Learn 227', price: 227, taxIncluded: true, data: 'Zoom, MS Teams, Google Meet & Office 365 (7 Days)', voice: 'Data Only', validity: '7 Days', ussd: '#678#', activationNote: 'Dial #678# → Work & Learn', tags: ['WFH'], popular: false, notes: 'Weekly online classes & remote work bundle.' },
-      { id: 'd-m-pre-5', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Work & Learn 495', price: 495, taxIncluded: true, data: '30GB Zoom, Teams, Meet & Learning Platforms', voice: 'Data Only', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Work & Learn / Reload Rs. 495', tags: ['WFH'], popular: false, notes: 'Monthly WFH & study video conferencing pack.' },
-      { id: 'd-m-pre-6', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Triple Blaster 345', price: 345, taxIncluded: true, data: '1.5GB Anytime Data', voice: '500 Min Dialog + 500 SMS', validity: '14 Days', ussd: '#678#', activationNote: 'Dial #678# → Combo / Reload Rs. 345', tags: ['Combo'], popular: false, notes: 'Value voice, SMS & data combo.' },
-      { id: 'd-m-pre-7', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Triple Blaster 777', price: 777, taxIncluded: true, data: '5GB Anytime Data', voice: 'Unlimited Dialog Calls + 1000 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Combo / Reload Rs. 777', tags: ['Combo'], popular: false, notes: 'Monthly Dialog-to-Dialog unlimited calls + data.' },
-      { id: 'd-m-pre-8', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Power Plan 499', price: 499, taxIncluded: true, data: '6GB Anytime Data', voice: '250 Min Any Net + 250 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Power Plans / Reload Rs. 499', tags: ['Combo'], popular: false, notes: 'All-in-one budget monthly prepaid plan.' },
-      { id: 'd-m-pre-9', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Power Plan 999', price: 999, taxIncluded: true, data: '20GB Anytime + Nonstop FUP Data', voice: 'Unlimited Any Net Calls + 1000 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Power Plans / Reload Rs. 999', tags: ['Popular'], popular: true, notes: 'Most popular Dialog all-in-one monthly prepaid plan.' },
-      { id: 'd-m-pre-10', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Power Plan 1,499', price: 1499, taxIncluded: true, data: '35GB Anytime + Unlimited Social Apps', voice: 'Unlimited Any Net Calls + 1000 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Power Plans / Reload Rs. 1,499', tags: ['Popular'], popular: true, notes: 'Heavy user monthly plan with 35GB Anytime.' },
-      { id: 'd-m-pre-11', operator: 'Dialog', category: 'Mobile', billing: 'Prepaid', name: 'Anytime Data 199 / 399 / 699', price: 399, taxIncluded: true, data: '6GB Anytime (Rs.199: 2.5GB | Rs.699: 12GB)', voice: 'Data Only', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# → Option 1 (Anytime Data)', tags: ['Data'], popular: false, notes: 'Pure anytime high-speed 4G/5G mobile data.' },
+      // =====================================================================
+      // AIRTEL SRI LANKA — VERIFIED EXACT DATA & SIM ERA SEPARATION
+      // =====================================================================
+      // A. Airtel Anytime Data Packs (After Aug 29, 2024 — 'new')
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 79', 79, true, '750 MB Anytime Data', 'Data Only (Reload Card)', 'Unlimited Validity', '*550#', '', '750 MB Anytime Data reload card with unlimited validity.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 89', 89, true, '1 GB Anytime Data', 'Data Only (Reload Card)', 'Unlimited Validity', '*550#', '', '1 GB Anytime Data reload card with unlimited validity.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 99', 99, true, '1 GB 4G Anytime Data', 'Data Only', '14 Days', '*99#', 'TRC/D/PRO/24/07', '14-day 1 GB 4G Anytime Data pack.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 405', 405, true, '5 GB 4G Anytime Data', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/22/07', '30-day 5 GB 4G Anytime Data pack.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 715', 715, true, '10 GB 4G Anytime Data', 'Data Only', '30 Days', '*715#', 'TRC/D/PRO/22/07', '30-day 10 GB 4G Anytime Data pack.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 1020', 1020, true, '15 GB 4G Anytime Data', 'Data Only', '30 Days', '*1020#', 'TRC/D/PRO/22/07', '30-day 15 GB 4G Anytime Data pack.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 1225', 1225, true, '20 GB 4G Anytime Data', 'Data Only', '30 Days', '*1225#', 'TRC/D/PRO/22/07', '30-day 20 GB 4G Anytime Data pack.', { airtelSimEra: 'new', popular: true }),
 
-      // --- Dialog Mobile Postpaid ---
-      { id: 'd-m-post-1', operator: 'Dialog', category: 'Mobile', billing: 'Postpaid', name: 'Dialog Power Plan 950', price: 950, taxIncluded: false, taxRate: 0.425, data: '15GB Anytime Data', voice: '500 Min Any Net + 500 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# or MyDialog App', tags: ['Postpaid'], popular: false, notes: 'Entry monthly postpaid plan (+ Govt. Tax).' },
-      { id: 'd-m-post-2', operator: 'Dialog', category: 'Mobile', billing: 'Postpaid', name: 'Dialog Power Plan 1,500', price: 1500, taxIncluded: false, taxRate: 0.425, data: '30GB Anytime Data', voice: 'Unlimited Any Net Calls + 1000 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# or MyDialog App', tags: ['Popular', 'Postpaid'], popular: true, notes: 'Popular postpaid combo with unlimited any-net calls.' },
-      { id: 'd-m-post-3', operator: 'Dialog', category: 'Mobile', billing: 'Postpaid', name: 'Dialog Power Plan 2,500', price: 2500, taxIncluded: false, taxRate: 0.425, data: '60GB Anytime Data', voice: 'Unlimited Any Net Calls + 1500 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# or MyDialog App', tags: ['Postpaid'], popular: false, notes: 'High-data professional postpaid plan.' },
-      { id: 'd-m-post-4', operator: 'Dialog', category: 'Mobile', billing: 'Postpaid', name: 'Dialog Power Plan 4,500', price: 4500, taxIncluded: false, taxRate: 0.425, data: '120GB Anytime Data + Roaming Perks', voice: 'Unlimited Any Net Calls + 2000 SMS', validity: '30 Days', ussd: '#678#', activationNote: 'Dial #678# or MyDialog App', tags: ['Postpaid'], popular: false, notes: 'Executive flagship postpaid package.' },
+      // B. Airtel 5G Anytime Data + Unlimited Calls (After Aug 29, 2024 — 'new')
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 1495', 1495, true, '25 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '25 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 1895', 1895, true, '40 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '40 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 2595', 2595, true, '75 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '75 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 2995', 2995, true, '100 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '100 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 3999', 3999, true, '200 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', 'Flagship 200 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new' }),
 
-      // --- SLT-Mobitel Mobile Prepaid ---
-      { id: 'm-m-pre-1', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Prepaid', name: 'Unlimited Max 988', price: 988, taxIncluded: true, data: '30GB Anytime + 6 Unlimited Social Apps (FB, WA, YT, IG, TikTok)', voice: 'Unlimited Any Net Calls & SMS', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# / Reload Rs. 988', tags: ['Popular', 'Unlimited'], popular: true, notes: 'Best-selling Mobitel all-in-one prepaid plan.' },
-      { id: 'm-m-pre-2', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Prepaid', name: 'Master Unlimited 1,298', price: 1298, taxIncluded: true, data: '40GB Anytime + Nonstop Social & Video', voice: 'Unlimited Any Net Calls & SMS', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# / Reload Rs. 1,298', tags: ['Unlimited'], popular: false, notes: 'Extra high-speed quota with nonstop social.' },
-      { id: 'm-m-pre-3', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Prepaid', name: 'One Shot Ultra 989', price: 989, taxIncluded: true, data: '30GB Anytime + Nonstop Social Media', voice: 'Unlimited Any Net Calls & SMS', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# / Reload Rs. 989', tags: ['Popular'], popular: true, notes: 'One Shot monthly combo with unlimited calling.' },
-      { id: 'm-m-pre-4', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Prepaid', name: 'Social Lite 215', price: 215, taxIncluded: true, data: 'Unlimited WhatsApp, FB, Instagram & YouTube (14 Days)', voice: 'Data Only', validity: '14 Days', ussd: '#170#', activationNote: 'Dial #170# → Social / Reload Rs. 215', tags: ['Social'], popular: false, notes: 'Affordable 14-day social media bundle.' },
-      { id: 'm-m-pre-5', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Prepaid', name: 'Triple Buddy 349', price: 349, taxIncluded: true, data: '2GB Anytime Data', voice: '500 Min Mobitel + 500 SMS', validity: '14 Days', ussd: '#170#', activationNote: 'Dial #170# / Reload Rs. 349', tags: ['Combo'], popular: false, notes: 'Value voice & data combo for 2 weeks.' },
-      { id: 'm-m-pre-6', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Prepaid', name: 'Anytime Data 249 / 499 / 999', price: 499, taxIncluded: true, data: '8GB Anytime (Rs.249: 3.5GB | Rs.999: 18GB)', voice: 'Data Only', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# → Anytime Data', tags: ['Data'], popular: false, notes: 'Pure anytime 4G/5G mobile data.' },
+      // C. Airtel New Youth Combo, Social & Voice Packs (After Aug 29, 2024 — 'new')
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel HD Social 109', 109, true, 'Free HD Social Media', '150 Min Any-Net Calls', '7 Days', '*109#', 'TRC/D/PRO/24/07', '7-day 150 Min Any-Net Calls + Free HD Social Media.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Combo 133', 133, true, '100 MB Anytime Data', 'Unlimited On-Net Calls + 50 Min Other Net + 1000 A2A SMS + 50 Any-Net SMS', '30 Days', '*550#', '', 'Monthly budget voice, SMS & 100 MB anytime data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Social 148', 148, true, 'Unlimited Facebook, WhatsApp & YouTube (SD 360p, 1 Mbps)', 'Data Only', '7 Days', '*148#', 'TRC/D/PRO/24/07', 'Weekly unlimited FB, WhatsApp & YouTube at 1 Mbps.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 167', 167, true, 'Voice Only', 'Unlimited Any-Net Local Calls', '7 Days', '*167#', 'TRC/D/PRO/24/07', '7-day unlimited Any-Net local calls.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 198', 198, true, 'Voice & SMS Only', '250 Min Any-Net Calls + 250 Any-Net SMS', '30 Days', '*198#', 'TRC/D/PRO/24/03', '30-day 250 Any-Net minutes & 250 Any-Net SMS.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel TikTok 277', 277, true, '10 GB TikTok Only (SD Quality)', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/25/02', 'Dedicated 10 GB TikTok monthly pack.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel TikTok Unlimited 297', 297, true, 'Unlimited Data for TikTok', 'Data Only', '7 Days', '*550#', '', '7-day unlimited TikTok streaming.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 398 (Rollover)', 398, true, '7 GB Anytime Data (1 GB/day with Data Rollover)', 'Unlimited Any-Net Calls + 250 Any-Net SMS', '7 Days', '*550#', 'TRC/D/ST/26/06', 'New 2026 Youth weekly rollover combo.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 399', 399, true, '3 GB 4G Anytime Data + Unlimited FB, WA, YT, IG, Viber, Imo (SD 360p)', 'Unlimited Any-Net Calls + 250 Any-Net SMS', '7 Days', '*399#', 'TRC/D/PRO/24/07', 'Weekly Youth combo with 3 GB Anytime + Unlimited Social & Calls.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Social 498', 498, true, 'Unlimited Facebook, WhatsApp & YouTube (SD 360p, 1 Mbps)', 'Data Only', '28 Days', '*498#', 'TRC/D/PRO/24/07', '28-day unlimited FB, WhatsApp & YouTube.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 548', 548, true, 'Voice Only', 'Unlimited Any-Net Local Calls', '28 Days', '*548#', 'TRC/D/PRO/24/07', '28-day unlimited Any-Net local calls.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 555', 555, true, 'Voice & SMS Only', '500 Min Any-Net Calls + 500 Any-Net SMS', '28 Days', '*550#', 'TRC/D/ST/26/03', '28-day 500 Any-Net mins & 500 Any-Net SMS.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 988', 988, true, '4 GB 4G Anytime Data + Unlimited FB, WA, YT, IG, Imo, Viber (SD 360p)', 'Unlimited Any-Net Calls + 1000 Any-Net SMS', '28 Days', '*988#', 'TRC/D/PRO/24/07', 'Popular 28-day Youth combo with 4 GB Anytime + Unlimited Social.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 1188', 1188, true, '12 GB 4G Anytime Data + Unlimited FB, WA, YT, IG, Imo, Viber (SD 360p)', 'Unlimited Any-Net Calls + 1000 Any-Net SMS', '28 Days', '*1188#', 'TRC/D/PRO/24/07', 'Best-selling 12 GB Anytime + Unlimited Social Youth pack!', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 1288 (Rollover)', 1288, true, '30 GB Anytime Data (1 GB/day with Data Rollover)', 'Unlimited Any-Net Calls + 1000 Any-Net SMS', '30 Days', '*550#', 'TRC/D/ST/26/06', 'New 2026 30 GB Rollover Youth pack!', { airtelSimEra: 'new', popular: true }),
 
-      // --- SLT-Mobitel Mobile Postpaid ---
-      { id: 'm-m-post-1', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Postpaid', name: 'Max Plus 1,100', price: 1100, taxIncluded: false, taxRate: 0.425, data: '20GB Anytime Data', voice: 'Unlimited Any Net Calls + 1000 SMS', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# or SelfCare App', tags: ['Postpaid'], popular: false, notes: 'Entry Mobitel Postpaid Max Plus plan (+ Tax).' },
-      { id: 'm-m-post-2', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Postpaid', name: 'Max Plus 1,900', price: 1900, taxIncluded: false, taxRate: 0.425, data: '45GB Anytime + Unlimited Social', voice: 'Unlimited Any Net Calls + 1500 SMS', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# or SelfCare App', tags: ['Popular', 'Postpaid'], popular: true, notes: 'Balanced postpaid plan for heavy callers & data.' },
-      { id: 'm-m-post-3', operator: 'SLT-Mobitel', category: 'Mobile', billing: 'Postpaid', name: 'Max Plus 3,200', price: 3200, taxIncluded: false, taxRate: 0.425, data: '90GB Anytime Data', voice: 'Unlimited Any Net Calls + 2000 SMS', validity: '30 Days', ussd: '#170#', activationNote: 'Dial #170# or SelfCare App', tags: ['Postpaid'], popular: false, notes: 'Premium monthly postpaid package (+ Tax).' },
+      // D. Airtel Legacy Freedom Packs & Data Top-Ups (ON OR BEFORE 29 Aug 2024 — 'legacy')
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Freedom Data Top-Up 409', 409, true, '7 GB 4G Anytime Data', 'Data Top-Up (Legacy Freedom SIMs)', '30 Days', '*409#', 'TRC/A/PRO/23/04', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Freedom Data Top-Up 1225', 1225, true, '20 GB 4G Anytime Data', 'Data Top-Up (Legacy Freedom SIMs)', '30 Days', '*1225#', 'TRC/A/PRO/23/04', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Weekly 174', 174, true, '1 GB 4G Anytime Data + Unlimited Social Media (9 Apps)', 'Unlimited Calls + 50 Any-Net SMS + 1000 A2A SMS', '7 Days', '*174#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Weekly 245', 245, true, '7 GB Anytime Data (1 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '7 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Weekly 269', 269, true, '7 GB Anytime Data (1 GB/day) + Unlimited Social Media', 'Unlimited Calls', '7 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Freedom Social Unlimited 389', 389, true, 'Unlimited FB, WhatsApp, YouTube & Messenger', 'Data Only', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Monthly 529', 529, true, '15 GB Anytime Data (500 MB/day)', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Monthly 769', 769, true, '30 GB Anytime Data (1 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Monthly 888', 888, true, '30 GB Anytime Data (1 GB/day) + Unlimited 9 Social Apps (FB, WA, YT, IG, TikTok, Messenger, Telegram, IMO, Viber)', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Monthly 909', 909, true, '30 GB Anytime Data (1 GB/day) + Unlimited 9 Social Apps', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*909#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Heavy Monthly 1588', 1588, true, '60 GB Anytime Data (2 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Heavy Monthly 1630', 1630, true, '60 GB Anytime Data (2 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*1630#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
+      p('Airtel', 'Mobile', 'Unlimited', 'Prepaid', 'Airtel Freedom 1 Mbps Unlimited 1883', 1883, true, 'Unlimited 4G Data (1 Mbps Speed)', 'Data Only', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
 
-      // --- Hutch Mobile Prepaid & Postpaid ---
-      { id: 'h-m-pre-1', operator: 'Hutch', category: 'Mobile', billing: 'Prepaid', name: 'Cliq / Ultimate Unlimited 898', price: 898, taxIncluded: true, data: 'Unlimited Non-Stop 4G Data (FUP)', voice: 'Data Only', validity: '30 Days', ussd: '*131#', activationNote: 'Dial *131# → Cliq / Reload Rs. 898', tags: ['Popular', 'Unlimited'], popular: true, notes: '30-day nonstop 4G internet for smartphones.' },
-      { id: 'h-m-pre-2', operator: 'Hutch', category: 'Mobile', billing: 'Prepaid', name: 'Ultimate Unlimited 1,175', price: 1175, taxIncluded: true, data: 'High-Speed Unlimited Non-Stop 4G Data', voice: 'Unlimited Any Net Calls', validity: '30 Days', ussd: '*131#', activationNote: 'Dial *131# / Hutch App', tags: ['Popular', 'Unlimited'], popular: true, notes: 'Complete unlimited data + unlimited calls.' },
-      { id: 'h-m-pre-3', operator: 'Hutch', category: 'Mobile', billing: 'Prepaid', name: 'Super 359 / Combo 358', price: 359, taxIncluded: true, data: '5GB Anytime + Social Bonus', voice: '300 Min Any Net Calls', validity: '30 Days', ussd: '*109#', activationNote: 'Dial *109# → Voice & Combo / Reload Rs. 359', tags: ['Combo'], popular: false, notes: 'Budget-friendly monthly call & data combo.' },
-      { id: 'h-m-pre-4', operator: 'Hutch', category: 'Mobile', billing: 'Prepaid', name: 'Hutch 237 Call Pack', price: 237, taxIncluded: true, data: 'N/A', voice: '300 Min Any Net Calls + 300 SMS', validity: '30 Days', ussd: '*109#', activationNote: 'Dial *109# / Reload Rs. 237', tags: ['Voice'], popular: false, notes: 'Affordable monthly any-net voice pack.' },
-      { id: 'h-m-pre-5', operator: 'Hutch', category: 'Mobile', billing: 'Prepaid', name: 'Anytime Data 498 / 998', price: 998, taxIncluded: true, data: '30GB Anytime 4G (Rs.498: 12GB)', voice: 'Data Only', validity: '30 Days', ussd: '*131#', activationNote: 'Dial *131# → Anytime Data', tags: ['Data'], popular: false, notes: 'Best-value anytime 4G data pack.' },
-      { id: 'h-m-post-1', operator: 'Hutch', category: 'Mobile', billing: 'Postpaid', name: 'Hutch Postpaid 950 / 1,550', price: 950, taxIncluded: false, taxRate: 0.425, data: '20GB Anytime (Rs.1,550: 40GB)', voice: 'Unlimited Any Net Calls', validity: '30 Days', ussd: '*131#', activationNote: 'Dial *131# or Hutch App', tags: ['Postpaid'], popular: false, notes: 'Monthly Hutch Postpaid plan (+ Tax).' },
+      // E. Airtel Postpaid Plans ('both')
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Freedom 900 Postpaid', 900, false, 'Anytime Data with Data Rollover up to 200 GB', 'Unlimited Any-Net Local Calls & SMS', 'Monthly', '*550#', '', 'Airtel Postpaid with Data Rollover up to 200 GB (+ Tax).', { airtelSimEra: 'both', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Freedom 1800 Postpaid', 1800, false, 'High-Volume Anytime Data with Data Rollover', 'Unlimited Any-Net Local Calls & SMS', 'Monthly', '*550#', '', 'Airtel Postpaid Freedom 1800 with Data Rollover (+ Tax).', { airtelSimEra: 'both' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Postpaid 2160 (100 GB)', 2160, false, '100 GB Anytime Data', '500 Min A2O + 300 Local SMS', 'Monthly', '*550#', '', '100 GB Anytime Data Postpaid plan (+ Tax).', { airtelSimEra: 'both', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Postpaid', 'Airtel 4G Smartbyte Add-ons (10GB / 20GB / 50GB)', 0, false, '10 GB / 20 GB / 50 GB Anytime Data Add-ons', 'For Airtel Postpaid Plans', 'Monthly', '*550#', '', 'Postpaid 4G Smartbyte extra data add-ons (+ Tax). Activate via MyAirtel App or *550#.', { airtelSimEra: 'both', priceLabel: 'Postpaid Add-on' }),
 
-      // --- Airtel Mobile Prepaid & Postpaid ---
-      { id: 'a-m-pre-1', operator: 'Airtel', category: 'Mobile', billing: 'Prepaid', name: 'Airtel Freedom 529', price: 529, taxIncluded: true, data: 'Monthly Data Bundle', voice: 'Any Net Voice + SMS Bundle', validity: '30 Days', ussd: '*550#', activationNote: 'Dial *550# / Reload Rs. 529', tags: ['Combo'], popular: false, notes: 'Budget monthly all-in-one Airtel Freedom pack.' },
-      { id: 'a-m-pre-2', operator: 'Airtel', category: 'Mobile', billing: 'Prepaid', name: 'Airtel Freedom 769 / 999', price: 999, taxIncluded: true, data: 'Daily High-Speed Data + Social', voice: 'Unlimited Any Net Calls + SMS', validity: '30 Days', ussd: '*550#', activationNote: 'Dial *550# / Reload Rs. 999', tags: ['Popular'], popular: true, notes: 'Rs.769 & Rs.999 monthly unlimited call + data packs.' },
-      { id: 'a-m-pre-3', operator: 'Airtel', category: 'Mobile', billing: 'Prepaid', name: 'Airtel Combo 398 / 749', price: 749, taxIncluded: true, data: '15GB Anytime Data (Rs.398: 6GB)', voice: 'Unlimited Calls', validity: '30 Days', ussd: '*550#', activationNote: 'Dial *550# / MyAirtel App', tags: ['Combo'], popular: false, notes: 'Value unlimited calls + anytime data combo.' },
-      { id: 'a-m-post-1', operator: 'Airtel', category: 'Mobile', billing: 'Postpaid', name: 'Airtel Postpaid 1,200 / 2,200', price: 1200, taxIncluded: false, taxRate: 0.425, data: '25GB Anytime (Rs.2,200: 55GB)', voice: 'Unlimited Any Net Calls', validity: '30 Days', ussd: '*550#', activationNote: 'Dial *550# or Hotline 1755', tags: ['Postpaid'], popular: false, notes: 'Airtel monthly postpaid plan (+ Tax).' },
+      // =====================================================================
+      // DIALOG MOBILE (37 VERIFIED PACKAGES - dialog.lk & phonebank.lk)
+      // =====================================================================
+      // Anytime Data (#678#, Tax Incl.)
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 159', 159, true, '1.5GB Anytime', 'Data Only', '14 Days', '#678#', '', '14-day Dialog anytime 4G/5G data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 265', 265, true, '2.5GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 2.5GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 385', 385, true, '4GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 4GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 515', 515, true, '6GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 6GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 915', 915, true, '12GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 12GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 1145', 1145, true, '16GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 16GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 1545', 1545, true, '25GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 25GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 1995', 1995, true, '40GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 40GB anytime data.'),
+      p('Dialog', 'Mobile', 'Anytime Data', 'Prepaid', 'Dialog Anytime 2495', 2495, true, '60GB Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 60GB anytime data.'),
+      p('Dialog', 'Mobile', '5G / Ultra', 'Prepaid', 'Dialog Anytime Ultra 2795', 2795, true, '100GB Anytime', 'Data Only', '30 Days', '#678#', '', '100GB Anytime Ultra data pack.'),
+      p('Dialog', 'Mobile', '5G / Ultra', 'Prepaid', 'Dialog Anytime Ultra 3795', 3795, true, '200GB Anytime', 'Data Only', '30 Days', '#678#', '', '200GB Anytime Ultra data pack.'),
+      p('Dialog', 'Mobile', '5G / Ultra', 'Prepaid', 'Dialog Anytime Ultra 5495', 5495, true, '300GB Anytime', 'Data Only', '30 Days', '#678#', '', '300GB Anytime Ultra data pack.'),
+      // Triple Blaster, Unlimited Blaster, Ultra & Call Blaster
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Dialog Triple Blaster 698', 698, true, '3GB Anytime + 0.75GB 5G Bonus', '1,500 Dialog/Airtel Mins + 1,500 SMS', '30 Days', '#678#', '', 'Monthly Dialog/Airtel voice, SMS & data.'),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Dialog Triple Blaster 877', 877, true, '5GB Anytime + 1.25GB 5G Bonus', '2,000 Any-Net Mins + 2,000 Any-Net SMS', '30 Days', '#678#', '', 'Popular Any-Net Triple Blaster.', { popular: true }),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Dialog Unlimited Blaster 399', 399, true, '3GB Anytime + Unlimited YT/FB/WA/Insta/IMO/Viber (360p)', 'Unlimited Any-Net Calls + 250 SMS', '7 Days', '#678#', '', '7-day complete Unlimited Blaster.'),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Dialog Unlimited Blaster 999', 999, true, '0.5GB Anytime + Unlimited FB/WA/YT (360p)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '#678#', '', 'Popular 30-day Unlimited Blaster.', { popular: true }),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Dialog Unlimited Blaster 1249', 1249, true, '5GB Anytime + Unlimited Social Media', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '#678#', '', '5GB Anytime + Unlimited Social & Calls.', { popular: true }),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Dialog Unlimited Blaster 1599', 1599, true, '15GB Anytime + Unlimited Social Media', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '#678#', '', '15GB Anytime + Unlimited Social & Calls.'),
+      p('Dialog', 'Mobile', '5G / Ultra', 'Prepaid', 'Dialog Ultra 1495', 1495, true, '25GB Anytime', 'Unlimited Any-Net Calls + 1,000 Any-Net SMS', '30 Days', '#678#', '', 'Dialog Ultra 25GB monthly combo.', { popular: true }),
+      p('Dialog', 'Mobile', '5G / Ultra', 'Prepaid', 'Dialog Ultra 2995', 2995, true, '100GB Anytime', 'Unlimited Any-Net Calls + 1,000 Any-Net SMS', '30 Days', '#678#', '', 'Dialog Ultra 100GB monthly combo.'),
+      p('Dialog', 'Mobile', '5G / Ultra', 'Prepaid', 'Dialog Ultra 3999', 3999, true, '200GB Anytime', 'Unlimited Any-Net Calls + 1,000 Any-Net SMS', '30 Days', '#678#', '', 'Dialog Ultra 200GB flagship combo.'),
+      p('Dialog', 'Mobile', 'Voice & SMS', 'Prepaid', 'Dialog Call Blaster 298', 298, true, 'Voice & SMS Only', '400 Any-Net Mins + 400 Any-Net SMS', '30 Days', '#678#', '', 'Monthly 400 Any-Net minutes & SMS.'),
+      p('Dialog', 'Mobile', 'Voice & SMS', 'Prepaid', 'Dialog Call Blaster 508', 508, true, 'Voice Only', 'Any-Net Voice Call Blaster', '30 Days', '#678#', '', 'Monthly Any-Net voice blaster.'),
+      p('Dialog', 'Mobile', 'Voice & SMS', 'Prepaid', 'Dialog Call Blaster 667', 667, true, 'Voice Only', 'Unlimited Any-Net Calls', '30 Days', '#678#', '', 'Monthly unlimited Any-Net voice calls.'),
+      // Fun Blaster & TikTok
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog Fun Blaster 134', 134, true, 'Social Media Bundle', 'Data Only', '14 / 30 Days', '#678#', '', '14 Days (30 Days via Digital Top-Up).'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog Fun Blaster 247', 247, true, 'Unlimited YT, FB, WA & Insta (1Mbps 360p) + 1GB Bonus Anytime', 'Data Only', '7 Days', '#678#', '', '7-day Fun Blaster with 1GB bonus.'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog TikTok Plan 277', 277, true, '10GB TikTok (1Mbps 360p)', 'Data Only', '30 Days', '#678#', 'TRC/D/PRO/25/02', 'Dedicated 10GB TikTok monthly pack.'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog TikTok Plan 297', 297, true, 'TikTok Social Plan (360p)', 'Data Only', '30 Days', '#678#', 'TRC/D/PRO/25/02', 'Monthly TikTok social plan.'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog Fun Blaster 488', 488, true, '20GB FB, WA, IMO, Viber & Insta (360p) + 2GB Bonus Anytime', 'Data Only', '30 Days', '#678#', '', 'Monthly 20GB social + 2GB anytime.'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog Fun Blaster 547', 547, true, 'Unlimited FB, WA & YT (360p) + 3GB Bonus Anytime', 'Data Only', '30 Days', '#678#', '', 'Activate via #678# only.', { popular: true }),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog Fun Blaster 797', 797, true, 'Unlimited FB, WA, YT & Insta (360p) + 4GB Anytime', '100 Any-Net Mins', '30 Days', '#678#', '', 'Complete social + 4GB + 100 mins.'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Prepaid', 'Dialog TikTok Plan 997', 997, true, 'High-Quota TikTok Plan', 'Data Only', '30 Days', '#678#', 'TRC/D/PRO/25/02', 'High-quota monthly TikTok plan.'),
+      // Dialog Postpaid Power Plans
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Dialog Power Plan 1300', 1300, false, '25GB Anytime (Rollover & Share) + Free Dialog Play (12m)', 'Unlimited Any-Net Voice + 1,000 Any-Net SMS', 'Monthly', '#678#', '', 'Entry Dialog Postpaid Power Plan (+ Tax).', { popular: true }),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Dialog Power Plan 2100', 2100, false, '65GB Anytime (Rollover & Share) + Free Dialog Play (12m)', 'Unlimited Any-Net Voice + 1,000 Any-Net SMS', 'Monthly', '#678#', '', '65GB Rollover & Share Power Plan (+ Tax).'),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Dialog Power Plan 3500', 3500, false, '150GB Anytime (Rollover & Share) + Lifetime Dialog Play', 'Unlimited Any-Net Voice + 1,000 Any-Net SMS', 'Monthly', '#678#', '', '150GB Power Plan with Lifetime Dialog Play (+ Tax).'),
+      p('Dialog', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Dialog Power Plan 6000', 6000, false, '400GB Anytime (Rollover & Share) + Lifetime Dialog Play', 'Unlimited Any-Net Voice + 1,000 SMS + Rs. 250 IDD', 'Monthly', '#678#', '', 'Flagship 400GB Power Plan (+ Tax).'),
+      p('Dialog', 'Mobile', 'Social & Video', 'Postpaid', 'Dialog Postpaid Unlimited YouTube Add-on', 120, false, 'Unlimited YouTube Add-on', 'For Postpaid Power Plans', 'Monthly', '#678#', '', 'Postpaid Power Plan YouTube add-on (+ Tax).'),
 
-      // ================== B. HOME BROADBAND (PREPAID & POSTPAID) ==================
-      // --- Dialog Home Broadband PREPAID ---
-      { id: 'd-bb-pre-1', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: '30GB Anytime Add-on', price: 699, taxIncluded: true, data: '30GB Anytime 4G Data', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Reload Rs. 699 / MyDialog App', tags: ['Popular'], popular: true, notes: 'Prepaid Home 4G router anytime data pack.' },
-      { id: 'd-bb-pre-2', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: 'Home Wi-Fi Social Plan', price: 760, taxIncluded: true, data: '20GB Anytime + 20GB FB/Insta/TikTok', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Reload Rs. 760 / MyDialog App', tags: ['Social'], popular: false, notes: '40GB total quota for home social media users.' },
-      { id: 'd-bb-pre-3', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: 'Home Wi-Fi YouTube Plan', price: 860, taxIncluded: true, data: '20GB Anytime + 30GB YouTube', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Reload Rs. 860 / MyDialog App', tags: ['YouTube'], popular: false, notes: '50GB total quota with dedicated YouTube data.' },
-      { id: 'd-bb-pre-4', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: '45GB Home Wi-Fi Anytime', price: 999, taxIncluded: true, data: '45GB Anytime 4G Data', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Reload Rs. 999 / MyDialog App', tags: ['Popular'], popular: true, notes: 'Popular prepaid home router pack under Rs. 1,000.' },
-      { id: 'd-bb-pre-5', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: '70GB Home Wi-Fi Anytime', price: 1499, taxIncluded: true, data: '70GB Anytime 4G Data', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Reload Rs. 1,499 / MyDialog App', tags: ['Data'], popular: false, notes: 'Large prepaid anytime quota for families.' },
-      { id: 'd-bb-pre-6', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: 'Home Social 40GB', price: 590, taxIncluded: true, data: '40GB YouTube & Social Media', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Reload Rs. 590 / MyDialog App', tags: ['Social'], popular: false, notes: 'Dedicated 40GB for YouTube, FB, IG, TikTok.' },
-      { id: 'd-bb-pre-7', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: 'Work & Learn Lite 35GB / Plus 80GB', price: 672, taxIncluded: true, data: '35GB WFH (Plus 80GB: Rs. 1,342)', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Reload Rs. 672 or 1,342', tags: ['WFH'], popular: false, notes: 'Zoom, MS Teams, Google Meet & e-learning.' },
-      { id: 'd-bb-pre-8', operator: 'Dialog', category: 'Home Broadband', billing: 'Prepaid', name: 'Gamer Lite (20GB)', price: 653, taxIncluded: true, data: '14GB Gaming + 6GB Anytime', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Reload Rs. 653', tags: ['Gaming'], popular: false, notes: 'Low-latency gaming data for PUBG, Free Fire, COD.' },
+      // =====================================================================
+      // DIALOG HOME BROADBAND (25 VERIFIED PACKAGES - dialog.lk)
+      // =====================================================================
+      // Postpaid HBB
+      p('Dialog', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'Dialog Home Wi-Fi 65GB', 1290, false, '65GB Anytime + Data Rollover + Free Dialog Play', '4G Home Broadband', 'Monthly', '1777', '', 'Postpaid HBB (Rs. 1,593 Tax Incl.).', { exactTaxIncl: 1593, popular: true }),
+      p('Dialog', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'Dialog Home Wi-Fi 100GB', 1890, false, '100GB Anytime + Data Rollover + Free Dialog Play', '4G Home Broadband', 'Monthly', '1777', '', 'Postpaid HBB (Rs. 2,334 Tax Incl.).', { exactTaxIncl: 2334, popular: true }),
+      p('Dialog', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'Dialog Home Wi-Fi 140GB', 2490, false, '140GB Anytime + Data Rollover + Free Dialog Play', '4G Home Broadband', 'Monthly', '1777', '', 'Postpaid HBB (Rs. 3,075 Tax Incl.).', { exactTaxIncl: 3075 }),
+      p('Dialog', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'Dialog Home Wi-Fi 175GB', 2990, false, '175GB Anytime + Data Rollover + Free Dialog Play', '4G Home Broadband', 'Monthly', '1777', '', 'Postpaid HBB (Rs. 3,693 Tax Incl.).', { exactTaxIncl: 3693 }),
+      p('Dialog', 'Broadband', 'Unlimited', 'Postpaid', 'Dialog HBB Unlimited 2Mbps', 2174, false, 'Unlimited Anytime Data @ 2Mbps', '4G Home Broadband', 'Monthly', '1777', '', 'Postpaid Unlimited 2Mbps (Rs. 2,685 Tax Incl.).', { exactTaxIncl: 2685 }),
+      p('Dialog', 'Broadband', 'Unlimited', 'Postpaid', 'Dialog HBB Unlimited 10Mbps', 3490, false, 'Unlimited Anytime Data @ Up to 10Mbps + Free Dialog Play', '4G Home Broadband', 'Monthly', '1777', '', 'Postpaid Unlimited 10Mbps (Rs. 4,310 Tax Incl.).', { exactTaxIncl: 4310, popular: true }),
+      // Prepaid HBB
+      p('Dialog', 'Broadband', 'Anytime Data', 'Prepaid', 'Dialog Prepaid HBB 30GB', 699, true, '30GB Anytime Data Add-on', 'Prepaid 4G Router', '30 Days', '1777', '', 'Popular 30GB prepaid router add-on.'),
+      p('Dialog', 'Broadband', 'Social & Video', 'Prepaid', 'Dialog Prepaid HBB Social 760', 760, true, '20GB Anytime + 20GB FB, Insta & TikTok', 'Prepaid 4G Router', '30 Days', '1777', '', 'Prepaid HBB social & anytime bundle.'),
+      p('Dialog', 'Broadband', 'Social & Video', 'Prepaid', 'Dialog Prepaid HBB YouTube 860', 860, true, '20GB Anytime + 30GB YouTube', 'Prepaid 4G Router', '30 Days', '1777', '', 'Prepaid HBB YouTube & anytime bundle.'),
+      p('Dialog', 'Broadband', 'Anytime Data', 'Prepaid', 'Dialog Prepaid HBB 45GB', 999, true, '45GB Anytime Data Add-on', 'Prepaid 4G Router', '30 Days', '1777', '', '45GB prepaid anytime HBB pack.', { popular: true }),
+      p('Dialog', 'Broadband', 'Anytime Data', 'Prepaid', 'Dialog Prepaid HBB 70GB', 1499, true, '70GB Anytime Data Add-on', 'Prepaid 4G Router', '30 Days', '1777', '', '70GB prepaid anytime HBB pack.'),
+      p('Dialog', 'Broadband', 'Social & Video', 'Prepaid', 'Dialog HBB Home Social 318', 318, true, '20GB YT, WA, FB, Insta & Viber', 'Prepaid 4G Router', '14 Days', '1777', '', '14-day home social streaming pack.'),
+      p('Dialog', 'Broadband', 'Social & Video', 'Prepaid', 'Dialog HBB Home Social 590', 590, true, '40GB YT, WA, FB, Insta & Viber', 'Prepaid 4G Router', '30 Days', '1777', '', '30-day home social streaming pack.'),
+      p('Dialog', 'Broadband', 'Work & Gaming', 'Prepaid', 'Dialog HBB Video Meet 298', 298, true, '30GB Zoom & Office 365', 'Prepaid HBB (Work & Learn)', '30 Days', '1777', '', 'Dedicated Zoom & Office 365 pack.'),
+      p('Dialog', 'Broadband', 'Work & Gaming', 'Prepaid', 'Dialog HBB Work & Learn Plus 672', 672, true, '35GB Zoom, Google, Office, YT & Web', 'Prepaid 4G Router', '30 Days', '1777', '', 'Work & Learn Plus 35GB router pack.'),
+      p('Dialog', 'Broadband', 'Work & Gaming', 'Prepaid', 'Dialog HBB Work & Learn Plus 1342', 1342, true, '80GB Zoom, Google, Office, YT & Web', 'Prepaid 4G Router', '30 Days', '1777', '', 'Work & Learn Plus 80GB router pack.'),
+      p('Dialog', 'Broadband', 'Work & Gaming', 'Prepaid', 'Dialog HBB Gamer Lite 653', 653, true, '14GB Gaming + 6GB Anytime', 'Prepaid 4G Router', '30 Days', '1777', '', 'Low-latency home gaming add-on.'),
+      p('Dialog', 'Broadband', 'Work & Gaming', 'Prepaid', 'Dialog HBB Gamer Lite 1334', 1334, true, '34GB Gaming + 11GB Anytime', 'Prepaid 4G Router', '30 Days', '1777', '', 'Heavy home gaming add-on.'),
+      p('Dialog', 'Broadband', 'Anytime Data', 'Prepaid', 'Dialog HBB 100GB Nighttime', 405, true, '100GB Night Data (12AM – 8AM)', 'Prepaid 4G Router', '30 Days', '1777', '', 'Midnight to 8AM 100GB downloads.'),
+      p('Dialog', 'Broadband', 'Unlimited', 'Prepaid', 'Dialog HBB Prepaid Unlimited 2Mbps (1 Day)', 260, true, 'Unlimited @ 2Mbps', 'Prepaid 4G Router', '1 Day', '1777', '', '24-hour unlimited 2Mbps.'),
+      p('Dialog', 'Broadband', 'Unlimited', 'Prepaid', 'Dialog HBB Prepaid Unlimited 4Mbps (1 Day)', 482, true, 'Unlimited @ 4Mbps', 'Prepaid 4G Router', '1 Day', '1777', '', '24-hour unlimited 4Mbps.'),
+      p('Dialog', 'Broadband', 'Unlimited', 'Prepaid', 'Dialog HBB Prepaid Unlimited 2Mbps (7 Days)', 802, true, 'Unlimited @ 2Mbps', 'Prepaid 4G Router', '7 Days', '1777', '', '7-day unlimited 2Mbps.'),
+      p('Dialog', 'Broadband', 'Unlimited', 'Prepaid', 'Dialog HBB Prepaid Unlimited 8Mbps (1 Day)', 890, true, 'Unlimited @ 8Mbps', 'Prepaid 4G Router', '1 Day', '1777', '', '24-hour unlimited 8Mbps.'),
+      p('Dialog', 'Broadband', 'Unlimited', 'Prepaid', 'Dialog HBB Prepaid Unlimited 4Mbps (7 Days)', 1563, true, 'Unlimited @ 4Mbps', 'Prepaid 4G Router', '7 Days', '1777', '', '7-day unlimited 4Mbps.'),
+      p('Dialog', 'Broadband', 'Social & Video', 'Postpaid', 'Dialog HBB Netflix Add-on (One-Time)', 586, false, 'Unlimited Netflix Streaming', 'Prepaid / Postpaid HBB (+ Tax)', '30 Days', '1777', '', 'Dedicated unlimited Netflix add-on (+ Tax).'),
 
-      // --- Dialog Home Broadband POSTPAID ---
-      { id: 'd-bb-post-1', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Home Wi-Fi 65GB Anytime', price: 1593, taxIncluded: true, data: '65GB Anytime + Data Rollover + Dialog Play', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Hotline 1777', tags: ['Data Rollover'], popular: false, notes: 'Tax Included monthly bill. Unused data rolls over.' },
-      { id: 'd-bb-post-2', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Home Wi-Fi 100GB Anytime', price: 2334, taxIncluded: true, data: '100GB Anytime + Data Rollover + Dialog Play', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Hotline 1777', tags: ['Popular', 'Data Rollover'], popular: true, notes: 'Tax Included. 100GB anytime with rollover.' },
-      { id: 'd-bb-post-3', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Home Wi-Fi 140GB Anytime', price: 3075, taxIncluded: true, data: '140GB Anytime + Data Rollover + Dialog Play', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Hotline 1777', tags: ['Data Rollover'], popular: false, notes: 'Tax Included monthly postpaid router plan.' },
-      { id: 'd-bb-post-4', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Home Wi-Fi 175GB Anytime', price: 3693, taxIncluded: true, data: '175GB Anytime + Data Rollover + Dialog Play', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Hotline 1777', tags: ['Data Rollover'], popular: false, notes: 'Tax Included high-capacity 4G Home Wi-Fi.' },
-      { id: 'd-bb-post-5', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Unlimited 2 Mbps Pack', price: 2685, taxIncluded: true, data: 'Unlimited Anytime at 2 Mbps', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Hotline 1777', tags: ['Unlimited'], popular: false, notes: 'Tax Included unlimited 4G browsing & SD video.' },
-      { id: 'd-bb-post-6', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Unlimited Up to 10 Mbps Pack', price: 4310, taxIncluded: true, data: 'Unlimited Anytime up to 10 Mbps', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'MyDialog App / Hotline 1777', tags: ['Unlimited'], popular: false, notes: 'Tax Included high-speed unlimited 4G Wi-Fi.' },
-      { id: 'd-bb-post-7', operator: 'Dialog', category: 'Home Broadband', billing: 'Postpaid', name: 'Dialog Fibre FTTx (60 / 100 / 200 Mbps)', price: 5490, taxIncluded: false, taxRate: 0.235, data: 'Unlimited 100 Mbps (60Mbps: Rs.3,490 | 200Mbps: Rs.9,490)', voice: 'Data Only', validity: '30 Days', ussd: '1777', activationNote: 'Hotline 1777 / Dialog Fibre Portal', tags: ['Fibre', 'Unlimited'], popular: true, notes: 'Ultra-fast Dialog Fibre unlimited speed plans (+ Tax).' },
+      // =====================================================================
+      // SLT-MOBITEL MOBILE (13 VERIFIED PACKAGES)
+      // =====================================================================
+      p('SLT-Mobitel', 'Mobile', 'Anytime Data', 'Prepaid', 'Mobitel Anytime Rollover 159', 159, true, '1.5GB Anytime (Data Rollover)', 'Data Only', '14 Days', '#170#', '', '14-day Mobitel anytime with rollover.'),
+      p('SLT-Mobitel', 'Mobile', 'Anytime Data', 'Prepaid', 'Mobitel Anytime Rollover 299', 299, true, '3.5GB Anytime (Data Rollover)', 'Data Only', '30 Days', '#170#', '', '30-day anytime with data rollover.'),
+      p('SLT-Mobitel', 'Mobile', 'Anytime Data', 'Prepaid', 'Mobitel Anytime Rollover 399', 399, true, '5GB Anytime (Data Rollover)', 'Data Only', '30 Days', '#170#', '', '30-day 5GB anytime with rollover.'),
+      p('SLT-Mobitel', 'Mobile', 'Anytime Data', 'Prepaid', 'Mobitel Anytime Rollover 499', 499, true, '7GB Anytime (Data Rollover)', 'Data Only', '30 Days', '#170#', '', '30-day 7GB anytime with rollover.'),
+      p('SLT-Mobitel', 'Mobile', 'Anytime Data', 'Prepaid', 'Mobitel Anytime Rollover 697', 697, true, '10GB Anytime (Data Rollover)', 'Data Only', '30 Days', '#170#', '', '30-day 10GB anytime with rollover.'),
+      p('SLT-Mobitel', 'Mobile', 'Anytime Data', 'Prepaid', 'Mobitel Anytime Rollover 999', 999, true, '15GB Anytime (Data Rollover)', 'Data Only', '30 Days', '#170#', '', '30-day 15GB anytime with rollover.'),
+      p('SLT-Mobitel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'MOBITEL 368', 368, true, '2.5GB Anytime', 'Unlimited Any-Net Calls + 250 Any-Net SMS', '7 Days', '#170#', '', 'Weekly Mobitel all-in-one combo.'),
+      p('SLT-Mobitel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'MOBITEL 1278', 1278, true, '10GB Anytime', 'Unlimited Any-Net Calls + 1,000 Any-Net SMS', '30 Days', '#170#', '', 'Monthly 10GB + Unlimited Calls & SMS.', { popular: true }),
+      p('SLT-Mobitel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'MOBITEL 1598', 1598, true, '40GB Anytime', 'Unlimited Any-Net Calls + 1,000 Any-Net SMS', '30 Days', '#170#', '', 'High-data 40GB monthly Mobitel combo.', { popular: true }),
+      p('SLT-Mobitel', 'Mobile', 'Unlimited', 'Prepaid', 'One Shot Ultra 7 Days', 488, true, 'Unlimited Data (FUP)', 'Unlimited Any-Net Calls', '7 Days', '#170#', '', '7-day One Shot Ultra unlimited.'),
+      p('SLT-Mobitel', 'Mobile', 'Unlimited', 'Prepaid', 'One Shot Ultra 30 Days', 1899, true, 'Unlimited Data (FUP)', 'Unlimited Any-Net Calls', '30 Days', '#170#', '', '30-day One Shot Ultra unlimited.', { popular: true }),
+      p('SLT-Mobitel', 'Mobile', 'Unlimited', 'Prepaid', 'One Shot Ultra 60 Days', 3779, true, 'Unlimited Data (FUP)', 'Unlimited Any-Net Calls', '60 Days', '#170#', '', '60-day One Shot Ultra unlimited.'),
+      p('SLT-Mobitel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Mobitel Postpaid MAX / One Shot Postpaid', 1490, false, 'Anytime Data', 'Unlimited Any-Net Calls & SMS', 'Monthly', '#170#', '', 'Activate via SelfCare App or 1717 (+ Tax).'),
 
-      // --- SLT-Mobitel Home Broadband PREPAID (4G LTE Prepaid) ---
-      { id: 's-bb-pre-1', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Prepaid', name: '4G LTE Prepaid Anytime 35GB', price: 899, taxIncluded: true, data: '35GB Anytime 4G LTE Data', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Reload Rs. 899', tags: ['Popular'], popular: true, notes: 'SLT 4G Prepaid router monthly anytime pack.' },
-      { id: 's-bb-pre-2', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Prepaid', name: '4G LTE Prepaid Anytime 75GB', price: 1899, taxIncluded: true, data: '75GB Anytime 4G LTE Data', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Reload Rs. 1,899', tags: ['Data'], popular: false, notes: 'High-quota SLT 4G Prepaid monthly pack.' },
-      { id: 's-bb-pre-3', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Prepaid', name: '4G Prepaid Mini 15GB', price: 499, taxIncluded: true, data: '15GB Anytime 4G LTE Data', voice: 'Data Only', validity: '14 Days', ussd: '1212', activationNote: 'MySLT App / Reload Rs. 499', tags: ['Budget'], popular: false, notes: '2-week quick reload pack for SLT 4G Prepaid.' },
-      { id: 's-bb-pre-4', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Prepaid', name: '4G Prepaid Work & Learn / Social', price: 590, taxIncluded: true, data: 'Dedicated WFH (Zoom/Teams) & Social Add-on', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Reload Rs. 590', tags: ['WFH', 'Social'], popular: false, notes: 'Monthly prepaid add-on for online classes & social.' },
+      // =====================================================================
+      // SLT-MOBITEL BROADBAND: FIBRE, 4G LTE, ADSL, PREPAID (22 VERIFIED)
+      // =====================================================================
+      // Fibre Postpaid
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT Fibre Starter', 2690, false, '80GB Anytime + Free 12am–7am (100/50 Mbps)', 'SLT Fibre (+ Tax)', 'Monthly', '1212', '', 'Entry 100Mbps Fibre plan with free night data.'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT Fibre Unlimited Home', 5900, false, 'Unlimited Data (100/50 Mbps)', 'Unlimited Calls (Optional PEOTV)', 'Monthly', '1212', '', 'Best-selling 100Mbps Unlimited Fibre (+ Tax).', { popular: true }),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT Fibre Unlimited Home Plus', 9900, false, 'Unlimited Data (200/100 Mbps)', 'Unlimited Calls', 'Monthly', '1212', '', '200Mbps Unlimited Fibre (+ Tax).'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT Fibre Unlimited Pro', 19900, false, 'Unlimited Data (500/200 Mbps)', 'Unlimited Calls', 'Monthly', '1212', '', '500Mbps Pro Unlimited Fibre (+ Tax).'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT Fibre Unlimited Edge', 29900, false, 'Unlimited Data (750/250 Mbps)', 'Unlimited Calls', 'Monthly', '1212', '', '750Mbps Edge Unlimited Fibre (+ Tax).'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT Fibre Unlimited Turbo', 39900, false, 'Unlimited Data (1000/300 Mbps)', 'Unlimited Calls', 'Monthly', '1212', '', '1Gbps Turbo Unlimited Fibre (+ Tax).'),
+      // 4G LTE HBB Postpaid
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT 4G HBB Anytime 50GB', 1290, false, '50GB Anytime + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', 'Entry 50GB 4G Home Broadband.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT 4G HBB Anytime 85GB', 1890, false, '85GB Anytime + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', '85GB 4G Home Broadband.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT 4G HBB Anytime 115GB', 2590, false, '115GB Anytime + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', '115GB 4G Home Broadband.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT 4G HBB Anytime 200GB', 3990, false, '200GB Anytime + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', '200GB 4G Home Broadband.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT 4G HBB Anytime 400GB', 7990, false, '400GB Anytime + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', '400GB 4G Home Broadband.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT LTE Flash 5', 2350, false, 'Daily 5GB + Unlimited Zoom/Meet/Teams + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', 'Daily 5GB reset + unlimited WFH meetings.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT LTE Flash 10', 4090, false, 'Daily 10GB + Unlimited Zoom/Meet/Teams + Free 12am–7am', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', 'Daily 10GB reset + unlimited WFH meetings.'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT LTE Unlimited 2', 2950, false, 'Unlimited 4G @ Up to 2Mbps', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', 'Unlimited 4G at up to 2Mbps.'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT LTE Unlimited 4', 5150, false, 'Unlimited 4G @ Up to 4Mbps', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', 'Unlimited 4G at up to 4Mbps.'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT LTE Unlimited 8', 7090, false, 'Unlimited 4G @ Up to 8Mbps', 'SLT 4G LTE Postpaid (+ Tax)', 'Monthly', '1212', '', 'Unlimited 4G at up to 8Mbps.'),
+      // ADSL Postpaid
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT ADSL Any Beat', 1550, false, '36GB Anytime + Free 12am–7am', 'SLT ADSL Postpaid (+ Tax)', 'Monthly', '1212', '', '36GB Anytime ADSL + Free Night.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT ADSL Any Flix', 2150, false, '53GB Anytime + Free 12am–7am', 'SLT ADSL Postpaid (+ Tax)', 'Monthly', '1212', '', '53GB Anytime ADSL + Free Night.'),
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Postpaid', 'SLT ADSL Any Tide', 3890, false, '100GB Anytime + Free 12am–7am', 'SLT ADSL Postpaid (+ Tax)', 'Monthly', '1212', '', '100GB Anytime ADSL + Free Night.'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT ADSL Unlimited 4', 5790, false, 'Unlimited ADSL @ Up to 4Mbps', 'SLT ADSL Postpaid (+ Tax)', 'Monthly', '1212', '', 'Unlimited ADSL up to 4Mbps.'),
+      p('SLT-Mobitel', 'Broadband', 'Unlimited', 'Postpaid', 'SLT ADSL Unlimited 8', 7490, false, 'Unlimited ADSL @ Up to 8Mbps', 'SLT ADSL Postpaid (+ Tax)', 'Monthly', '1212', '', 'Unlimited ADSL up to 8Mbps.'),
+      // Prepaid 4G HBB
+      p('SLT-Mobitel', 'Broadband', 'Fibre / 4G Home', 'Prepaid', 'SLT 4G Prepaid Reload Bundles', 490, true, 'Flexible Prepaid 4G Anytime & Time-Based Data', 'MySLT App / Reload', '7–30 Days', '1212', '', 'Prepaid 4G Home Broadband bundles from Rs. 490 to Rs. 2,990.', { priceLabel: 'Rs. 490 – 2,990' }),
 
-      // --- SLT-Mobitel Home Broadband POSTPAID (4G LTE & Fibre) ---
-      { id: 's-bb-post-1', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: '4G LTE Postpaid 50GB Anytime', price: 1290, taxIncluded: false, taxRate: 0.235, data: '50GB Anytime + Free Unlimited 12am–7am', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Popular', 'Free Night Data'], popular: true, notes: 'Includes Free Unlimited Night Data (12am–7am).' },
-      { id: 's-bb-post-2', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: '4G LTE Postpaid 85GB Anytime', price: 1890, taxIncluded: false, taxRate: 0.235, data: '85GB Anytime + Free Unlimited 12am–7am', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Free Night Data'], popular: false, notes: '85GB anytime + free midnight-7am unlimited.' },
-      { id: 's-bb-post-3', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: '4G LTE Postpaid 115GB Anytime', price: 2590, taxIncluded: false, taxRate: 0.235, data: '115GB Anytime + Free Unlimited 12am–7am', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Free Night Data'], popular: false, notes: '115GB anytime + free midnight-7am unlimited.' },
-      { id: 's-bb-post-4', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: '4G LTE Postpaid 200GB Anytime', price: 3990, taxIncluded: false, taxRate: 0.235, data: '200GB Anytime + Free Unlimited 12am–7am', voice: 'Data Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Free Night Data'], popular: false, notes: 'Heavy 200GB anytime + free midnight-7am unlimited.' },
-      { id: 's-bb-post-5', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Starter 80GB Anytime', price: 2690, taxIncluded: false, taxRate: 0.235, data: '80GB Anytime (100/50 Mbps) + Free 12am–7am', voice: 'No Line Rental', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Popular'], popular: true, notes: 'Entry SLT Fibre plan with no extra voice line rental.' },
-      { id: 's-bb-post-6', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Unlimited Home (100/50 Mbps)', price: 5900, taxIncluded: false, taxRate: 0.235, data: 'Truly Unlimited 100 Mbps Down / 50 Mbps Up', voice: 'Unlimited SLT Calls', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Popular', 'Unlimited'], popular: true, notes: '2026 Revised Tariff! Truly unlimited Fibre + calls.' },
-      { id: 's-bb-post-7', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Unlimited Home Plus (200/100 Mbps)', price: 9900, taxIncluded: false, taxRate: 0.235, data: 'Truly Unlimited 200 Mbps Down / 100 Mbps Up', voice: 'Unlimited SLT Calls', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Unlimited'], popular: false, notes: 'Ideal for 4K streaming, gaming & large families.' },
-      { id: 's-bb-post-8', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Unlimited Twin (200/200 Mbps)', price: 14900, taxIncluded: false, taxRate: 0.235, data: 'Symmetrical 200 Mbps Down / 200 Mbps Up', voice: 'Unlimited SLT Calls', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Unlimited'], popular: false, notes: 'Equal upload & download speed for creators.' },
-      { id: 's-bb-post-9', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Unlimited Pro (500/200 Mbps)', price: 19900, taxIncluded: false, taxRate: 0.235, data: 'Ultra-Fast 500 Mbps Down / 200 Mbps Up', voice: 'Unlimited SLT Calls', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Unlimited'], popular: false, notes: 'Half-gigabit ultra-fast unlimited Fibre.' },
-      { id: 's-bb-post-10', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Unlimited Edge (750/250 Mbps)', price: 29900, taxIncluded: false, taxRate: 0.235, data: '750 Mbps Down / 250 Mbps Up', voice: 'Unlimited SLT Calls', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Unlimited'], popular: false, notes: 'High-bandwidth unlimited Fibre connection.' },
-      { id: 's-bb-post-11', operator: 'SLT-Mobitel', category: 'Home Broadband', billing: 'Postpaid', name: 'Fibre Unlimited Turbo (1Gbps / 300 Mbps)', price: 39900, taxIncluded: false, taxRate: 0.235, data: 'Gigabit 1000 Mbps Down / 300 Mbps Up', voice: 'Unlimited SLT Calls', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Fibre', 'Unlimited'], popular: false, notes: 'Flagship 1Gbps SLT Fibre for power users & offices.' },
+      // =====================================================================
+      // HUTCH SRI LANKA (16 VERIFIED PACKAGES - trc.gov.lk & phonebank.lk)
+      // =====================================================================
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Hutch Any-Net Combo 98', 98, true, 'Any-Net Data & Calling Combo', 'Any-Net Calling & Data', '7 Days', '*131#', 'TRC/H/ST/26/07', '2026 TRC-approved budget Any-Net combo.'),
+      p('Hutch', 'Mobile', 'Anytime Data', 'Prepaid', 'Hutch Anytime 159', 159, true, '2GB Anytime Data', 'Data Only', '14 Days', '*131#', '', '14-day 2GB anytime data.'),
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Hutch Unlimited Calls 189', 189, true, '1GB Data', 'Unlimited Any-Net Calls', '7 Days', '*131#', '', '7-day unlimited Any-Net calls + 1GB.'),
+      p('Hutch', 'Mobile', 'Anytime Data', 'Prepaid', 'Hutch Anytime 285', 285, true, '4GB Anytime Data', 'Data Only', '30 Days', '*131#', '', '30-day 4GB anytime data.'),
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Hutch Any-Net Combo 298', 298, true, 'Any-Net Data & Calling Combo', 'Any-Net Calling & Data', '30 Days', '*131#', 'TRC/H/ST/26/07', '2026 TRC-approved Any-Net combo.'),
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Hutch Unlimited Calls & Data 329', 329, true, 'Data Quota Included', 'Unlimited Calling + Data Quota', '7–14 Days', '*131#', 'TRC/H/ST/26/08', '2026 TRC-approved unlimited calling & data.'),
+      p('Hutch', 'Mobile', 'Anytime Data', 'Prepaid', 'Hutch Anytime 405', 405, true, '5.5GB Anytime Data', 'Data Only', '30 Days', '*131#', '', '30-day 5.5GB anytime data.'),
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Hutch Unlimited Calls 599', 599, true, '3GB Data', 'Unlimited Any-Net Calls', '30 Days', '*131#', '', 'Monthly unlimited Any-Net calls + 3GB.'),
+      p('Hutch', 'Mobile', 'Unlimited', 'Prepaid', 'Hutch Ultimate 619', 619, true, 'Unlimited Data (25GB FUP)', 'Unlimited Any-Net Calls + 125 Any-Net SMS', '7 Days', '*131#', '', 'Popular 7-day Ultimate 25GB FUP combo.', { popular: true }),
+      p('Hutch', 'Mobile', 'Anytime Data', 'Prepaid', 'Hutch Anytime 715', 715, true, '10.5GB Anytime Data', 'Data Only', '30 Days', '*131#', '', '30-day 10.5GB anytime data.'),
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Hutch Unlimited Calls & Data 999', 999, true, 'Data Quota Included', 'Unlimited Calling + Data Quota', '30 Days', '*131#', 'TRC/H/ST/26/08', '2026 TRC-approved monthly unlimited calls & data.', { popular: true }),
+      p('Hutch', 'Mobile', 'Anytime Data', 'Prepaid', 'Hutch Anytime 1021', 1021, true, '15.75GB Anytime Data', 'Data Only', '30 Days', '*131#', '', '30-day 15.75GB anytime data.'),
+      p('Hutch', 'Mobile', 'Anytime Data', 'Prepaid', 'Hutch Anytime 1228', 1228, true, '21GB Anytime Data', 'Data Only', '30 Days', '*131#', '', '30-day 21GB anytime data.'),
+      p('Hutch', 'Mobile', 'Unlimited', 'Prepaid', 'Hutch Cliq Unlimited (App)', 220, true, 'Time-Based Unlimited 4G up to 10Mbps', 'Hourly / Daily / Weekly / Monthly via Cliq App', 'Flexible', '*131#', '', 'Activate via Hutch Cliq App or *131#.', { priceLabel: 'From Rs. 220+', popular: true }),
+      p('Hutch', 'Mobile', 'Social & Video', 'Prepaid', 'Hutch Level-Up Non-Stop', 0, true, 'Non-Stop Access to 11 Essential Social & Work Apps', 'App / USSD Activation', 'Flexible', '*131#', '', 'Non-stop access to 11 social & work apps.', { priceLabel: 'App / USSD' }),
+      p('Hutch', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Hutch Postpaid Combo / Unlimited Plans', 999, false, 'Anytime Data', 'Unlimited Any-Net Calls', 'Monthly', '*131#', '', 'Activate via Hutch App or 1788 (+ Tax).', { priceLabel: 'From Rs. 999' }),
 
-      // ================== C. DIALOG TELEVISION (PREPAID & POSTPAID) ==================
-      { id: 'dtv-pre-1', operator: 'Dialog', category: 'Dialog TV', billing: 'Prepaid', name: 'Per Day TV Basic', price: 15, taxIncluded: true, data: '40+ Local & Popular Channels (Pay as you watch)', voice: 'From Rs. 15 / Day', validity: 'Daily', ussd: '#679#', activationNote: 'Dial #679# or MyDialog App', tags: ['Popular', 'Per Day'], popular: true, notes: 'Flexible daily rental — pay only for days you watch.' },
-      { id: 'dtv-pre-2', operator: 'Dialog', category: 'Dialog TV', billing: 'Prepaid', name: 'Super Max Monthly Prepaid', price: 998, taxIncluded: true, data: '98 Channels (Local, Entertainment, Kids & News)', voice: 'Prepaid Monthly', validity: '30 Days', ussd: '#679#', activationNote: 'Dial #679# / Reload Rs. 998', tags: ['Popular'], popular: true, notes: 'Tax Included monthly prepaid Dialog TV bundle.' },
-      { id: 'dtv-pre-3', operator: 'Dialog', category: 'Dialog TV', billing: 'Prepaid', name: 'Sports Plus Monthly Prepaid', price: 1498, taxIncluded: true, data: '110 Channels incl. Star Sports & Sony Sports', voice: 'Prepaid Monthly', validity: '30 Days', ussd: '#679#', activationNote: 'Dial #679# / Reload Rs. 1,498', tags: ['Sports'], popular: false, notes: 'Complete sports & entertainment prepaid TV pack.' },
-      { id: 'dtv-post-1', operator: 'Dialog', category: 'Dialog TV', billing: 'Postpaid', name: 'Dialog TV Pearl', price: 1000, taxIncluded: false, taxRate: 0.425, data: '77 Channels (Local & Essential Entertainment)', voice: 'Postpaid Monthly', validity: '30 Days', ussd: '#679#', activationNote: 'Dial #679# / MyDialog App', tags: ['Postpaid'], popular: false, notes: 'Entry Dialog TV Postpaid package (+ Tax).' },
-      { id: 'dtv-post-2', operator: 'Dialog', category: 'Dialog TV', billing: 'Postpaid', name: 'Dialog TV Thee', price: 1060, taxIncluded: false, taxRate: 0.425, data: '72 Channels (Tamil Entertainment Focus)', voice: 'Postpaid Monthly', validity: '30 Days', ussd: '#679#', activationNote: 'Dial #679# / MyDialog App', tags: ['Tamil', 'Postpaid'], popular: false, notes: 'Dedicated Tamil movies, serials & music channels.' },
-      { id: 'dtv-post-3', operator: 'Dialog', category: 'Dialog TV', billing: 'Postpaid', name: 'Dialog TV Diamond', price: 1560, taxIncluded: false, taxRate: 0.425, data: '94 Channels (Movies, Kids & Sports)', voice: 'Postpaid Monthly', validity: '30 Days', ussd: '#679#', activationNote: 'Dial #679# / MyDialog App', tags: ['Popular', 'Postpaid'], popular: true, notes: 'Great family postpaid package with movies & sports.' },
-      { id: 'dtv-post-4', operator: 'Dialog', category: 'Dialog TV', billing: 'Postpaid', name: 'Dialog TV Gold', price: 2680, taxIncluded: false, taxRate: 0.425, data: '125 Channels (Full HD/SD Entertainment, Sports & Movies)', voice: 'Postpaid Monthly', validity: '30 Days', ussd: '#679#', activationNote: 'Dial #679# / MyDialog App', tags: ['HD', 'Postpaid'], popular: false, notes: 'Premium full-channel Dialog TV postpaid lineup.' },
-
-      // ================== D. SLT-MOBITEL PEOTV (POSTPAID + PEOTV GO) ==================
-      { id: 'peo-1', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Silver', price: 1125, taxIncluded: false, taxRate: 0.425, data: '~79–90 Channels + 48Hr Rewind TV & VOD', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Popular', 'Rewind TV'], popular: true, notes: 'Entry PEOTV package with 48-hour Rewind TV.' },
-      { id: 'peo-2', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Unnatham', price: 1125, taxIncluded: false, taxRate: 0.425, data: '~75 Channels (Tamil Focus) + 48Hr Rewind TV', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Tamil', 'Rewind TV'], popular: false, notes: 'Curated Tamil entertainment PEOTV package.' },
-      { id: 'peo-3', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Silver Plus', price: 1375, taxIncluded: false, taxRate: 0.425, data: '~95 Channels + 48Hr Rewind TV & VOD', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Rewind TV'], popular: false, notes: 'Expanded Silver channel lineup with Rewind TV.' },
-      { id: 'peo-4', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Family', price: 1625, taxIncluded: false, taxRate: 0.425, data: '~100 Channels (Kids & Family) + 48Hr Rewind TV', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Family', 'Rewind TV'], popular: false, notes: 'Best for households with kids & documentary fans.' },
-      { id: 'peo-5', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Entertainment', price: 1875, taxIncluded: false, taxRate: 0.425, data: '~92–114 Channels + 48Hr Rewind TV & VOD', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Rewind TV'], popular: false, notes: 'Movies, drama & international entertainment.' },
-      { id: 'peo-6', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Gold', price: 2100, taxIncluded: false, taxRate: 0.425, data: '115+ Channels incl. Sports & Movies + Rewind TV', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Popular', 'Sports'], popular: true, notes: 'Popular all-round sports, movies & family pack.' },
-      { id: 'peo-7', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Platinum', price: 2660, taxIncluded: false, taxRate: 0.425, data: '130+ Channels + 48Hr Rewind TV & VOD', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Premium'], popular: false, notes: 'Extensive international, sports & movie lineup.' },
-      { id: 'peo-8', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO Titanium', price: 2940, taxIncluded: false, taxRate: 0.425, data: '140+ Full Channel Lineup + 48Hr Rewind TV', voice: 'Catch-up & Pause Live TV', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['Full Lineup'], popular: false, notes: 'Complete SD/HD PEOTV channel collection.' },
-      { id: 'peo-9', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Postpaid', name: 'PEO HD Plus (Fibre Only)', price: 3125, taxIncluded: false, taxRate: 0.425, data: '151 Channels incl. 30 HD Channels + Rewind TV', voice: 'SLT Fibre Only', validity: '30 Days', ussd: '1212', activationNote: 'MySLT App / Hotline 1212', tags: ['30 HD', 'Fibre Only'], popular: false, notes: 'Crystal clear 30 HD channels exclusively on SLT Fibre.' },
-      { id: 'peo-10', operator: 'SLT-Mobitel', category: 'SLT PEOTV', billing: 'Prepaid', name: 'PEOTV GO App / Box (OTT)', price: 750, taxIncluded: false, taxRate: 0.425, data: '50+ Live Channels + Rewind TV (Wireless OTT)', voice: 'Mobile / Smart TV App', validity: '30 Days', ussd: '1212', activationNote: 'PEOTV GO App / Hotline 1212', tags: ['Popular', 'Wireless OTT'], popular: true, notes: 'Watch PEOTV anywhere on Mobile, Android TV or Box.' }
+      // =====================================================================
+      // TELEVISION: DIALOG TV & SLT PEOTV (11 VERIFIED PACKAGES)
+      // =====================================================================
+      // Dialog TV Postpaid
+      p('Dialog', 'TV', 'TV Channels', 'Postpaid', 'Dialog TV Pearl (Postpaid)', 1000, false, '77 Channels', 'Postpaid TV (+ Tax)', 'Monthly', '#679#', '', 'New Connection Rs. 8,990. Dial #679# / MyDialog App.'),
+      p('Dialog', 'TV', 'TV Channels', 'Postpaid', 'Dialog TV Thee (Postpaid)', 1060, false, '72 Channels (Tamil Entertainment Focus)', 'Postpaid TV (+ Tax)', 'Monthly', '#679#', '', 'Tamil entertainment focus. New Connection Rs. 8,990.'),
+      p('Dialog', 'TV', 'TV Channels', 'Postpaid', 'Dialog TV Diamond (Postpaid)', 1560, false, '94 Channels', 'Postpaid TV (+ Tax)', 'Monthly', '#679#', '', 'Popular family postpaid TV. New Connection Rs. 8,990.', { popular: true }),
+      p('Dialog', 'TV', 'TV Channels', 'Postpaid', 'Dialog TV Gold (Postpaid)', 2680, false, '125 Channels', 'Postpaid TV (+ Tax)', 'Monthly', '#679#', '', 'Complete 125-channel Dialog TV. New Connection Rs. 8,990.'),
+      // Dialog TV Prepaid
+      p('Dialog', 'TV', 'TV Channels', 'Prepaid', 'Dialog TV Super Max (Prepaid)', 998, true, '98 Channels', 'Prepaid Monthly TV', 'Monthly', '#679#', '', 'New Connection Rs. 10,990. Tax included.', { popular: true }),
+      p('Dialog', 'TV', 'TV Channels', 'Prepaid', 'Dialog TV Sports Plus (Prepaid)', 1498, true, '110 Channels (Includes Sports)', 'Prepaid Monthly TV', 'Monthly', '#679#', '', 'Includes Star & Sony Sports. New Connection Rs. 10,990.'),
+      p('Dialog', 'TV', 'TV Channels', 'Prepaid', 'Dialog TV Per Day (Prepaid)', 0, true, 'Flexible Pay-Per-Day Channel Packs', 'Daily Prepaid Rental', 'Daily', '#679#', '', 'Activate via MyDialog App / #679#. Pay only on days you watch.', { priceLabel: 'Daily Rental' }),
+      // SLT PEOTV
+      p('SLT-Mobitel', 'TV', 'TV Channels', 'Postpaid', 'SLT PEO Silver', 1125, false, '79 Channels + Rewind TV', 'Postpaid PEOTV (+ Tax)', 'Monthly', '1212', '', '79 channels with 48-hour Rewind TV.', { popular: true }),
+      p('SLT-Mobitel', 'TV', 'TV Channels', 'Postpaid', 'SLT PEO Entertainment', 1875, false, '92 Channels + Rewind TV', 'Postpaid PEOTV (+ Tax)', 'Monthly', '1212', '', '92 entertainment channels + Rewind TV.'),
+      p('SLT-Mobitel', 'TV', 'TV Channels', 'Postpaid', 'SLT PEO HD Plus', 3125, false, '124 Channels (HD + SD) + Rewind TV', 'Postpaid PEOTV (+ Tax)', 'Monthly', '1212', '', '124 HD & SD channels + Rewind TV.'),
+      p('SLT-Mobitel', 'TV', 'TV Channels', 'Prepaid', 'SLT PEOTV GO', 0, true, 'Watch Live TV & VOD on Mobile / Android TV', 'Prepaid / Postpaid OTT App', 'Monthly', '1212', '', 'Stream PEOTV anywhere via PEOTV GO App.', { priceLabel: 'App Streaming' })
     ];
 
     // =========================================================================
-    // 2. TRANSLATIONS (Sinhala Default / English)
+    // 2. TRANSLATIONS (SINHALA DEFAULT / ENGLISH)
     // =========================================================================
     const I18N = {
       si: {
-        subtitle: 'ශ්‍රී ලංකා ටෙලිකොම් පැකේජ් එකතුව (2026/27)',
-        ussdBtn: 'USSD කේත',
+        subtitle: 'ශ්‍රී ලංකා ටෙලිකොම් හා TV පැකේජ් එකතුව (Verified Dec 2026 / Jan 2027)',
+        ussdBtn: 'USSD / Hotlines',
         taxBtn: 'බදු කැල්කියුලේටරය',
-        searchPlaceholder: 'පැකේජ් නම, මිල (999, 5900), USSD (#678#), PEOTV, Dialog TV, Fibre සොයන්න...',
-        taxToggleLabel: 'බදු ඇතුළත් මිල පෙන්වන්න',
-        taxToggleSub: '+ Tax පැකේජ් සඳහා (23.5% / 42.5% බදු)',
+        searchPlaceholder: 'පැකේජ් නම, මිල (988, 1188, 1495), USSD (*550#), TRC කේතය, Youth, Fibre, PEOTV සොයන්න...',
+        taxToggleLabel: 'බදු ඇතුළත් මිල (+Tax) පෙන්වන්න',
+        taxToggleSub: 'Broadband ~23.5% | Voice/TV ~42.6%',
+        airtelTitle: 'Airtel SIM සක්‍රිය කළ දිනය අනුව පැකේජ් වෙන්කර බලන්න',
+        airtelDesc: 'ඔබේ SIM එක 2024 අගෝස්තු 29ට පෙර සක්‍රිය කළ එකක්දැයි පරීක්ෂා කිරීමට *755# අමතන්න.',
+        airtelEraTabs: {
+          all: 'සියලුම Airtel පැකේජ්',
+          legacy: '2024 අගෝ. 29 හෝ ඊට පෙර SIM (Freedom Packs)',
+          new: '2024 අගෝ. 29 න් පසු SIM (New Youth & 5G)'
+        },
+        airtelEraBadges: {
+          legacy: '≤ 2024 අගෝ. 29 SIM',
+          new: '2024 අගෝ. 29 න් පසු SIM',
+          both: 'සියලුම Airtel SIM'
+        },
         all: 'සියල්ල',
         resultsFound: (n) => `පැකේජ් ${n} ක් හමුවිය`,
+        totalBadge: (n) => `Verified: ${n} Plans`,
         resetFilters: 'පෙරහන් ඉවත් කරන්න',
+        loadMore: (rem) => `තවත් පැකේජ් පෙන්වන්න (ඉතිරි ${rem})`,
         details: 'විස්තර',
         compare: 'සංසන්දනය',
         compared: 'තෝරාගත්තා ✓',
-        taxIncluded: 'බදු ඇතුළත්',
-        plusTax: '+ බදු',
+        taxIncluded: 'Tax Included',
+        plusTax: '+ Tax',
         estTaxIncl: 'බදු සමඟ ආසන්න',
         basePrice: 'මූලික මිල',
         dataQuota: 'ඩේටා / නාලිකා / වේගය',
         voiceSms: 'ඇමතුම් / විශේෂාංග',
         validity: 'වලංගු කාලය',
         activation: 'සක්‍රිය කරන ආකාරය',
-        notes: 'විශේෂ සටහන් / FUP',
-        dialToActivate: '📞 ඩයල් කර Active කරන්න',
-        dialHotline: '📞 Hotline අමතන්න',
+        notes: 'විශේෂ සටහන් / TRC',
+        activateDial: '📞 Activate',
+        callHotline: '📞 Hotline',
         copyCode: 'කේතය කොපි',
         copyWhatsapp: 'WhatsApp කොපි කරන්න',
         close: 'වසන්න',
@@ -490,41 +658,68 @@
         emptyReset: 'සියලුම පැකේජ් පෙන්වන්න',
         ussdTitle: 'USSD කේත සහ පාරිභෝගික සේවා අංක',
         taxTitle: 'ශ්‍රී ලංකා ටෙලිකොම් බදු කැල්කියුලේටරය',
-        calcPriceLbl: 'මූලික පැකේජ් මිල (රු. - බදු රහිත)',
+        calcPriceFwd: 'මූලික පැකේජ් මිල (රු. - බදු රහිත)',
+        calcPriceRev: 'බදු ඇතුළත් මුළු මිල (රු. - Tax Incl.)',
         calcTypeLbl: 'සේවා වර්ගය තෝරන්න',
-        calcBaseLbl: 'මූලික ගාස්තුව:',
-        calcTaxLbl: 'ඇස්තමේන්තුගත බදු:',
-        calcTotalLbl: 'අවසාන මාසික බිල (ආසන්න):',
-        calcNote: 'සටහන: ශ්‍රී ලංකාවේ Broadband/Data සඳහා ~23.5% ක් ද, Mobile Voice/Postpaid සහ Pay TV සඳහා ~42.5% ක් ද ආසන්න වශයෙන් රජයේ බදු (VAT, SSCL, Telecom Levy) එකතු වේ.',
-        footerDisclaimer: 'වැදගත් සටහන: දුරකථන ගාස්තු, නාලිකා ලැයිස්තු, FUP නීති සහ TRCSL බදු අනුපාත කාලීනව වෙනස් විය හැක. පැකේජයක් සක්‍රිය කිරීමට පෙර MyDialog, SLT-Mobitel SelfCare, MySLT, Hutch App හෝ MyAirtel හරහා නිවැරදි ගාස්තුව තහවුරු කරගන්න.',
+        calcBaseLbl: 'මූලික ගාස්තුව (Base):',
+        calcTaxLbl: 'ඇස්තමේන්තුගත බදු (Tax):',
+        calcTotalLbl: 'අවසාන බිල (Tax Incl.):',
+        calcNote: 'සටහන: ශ්‍රී ලංකාවේ Broadband/Data සඳහා ~23.5% ක් ද, Mobile Voice/Postpaid සහ Pay TV සඳහා ~42.6% ක් ද ආසන්න වශයෙන් රජයේ බදු (VAT, SSCL, Telecom Levy) අදාළ වේ.',
+        footerDisclaimer: 'වැදගත් සටහන: සියලුම පැකේජ් විස්තර 2026 දෙසැම්බර් / 2027 ජනවාරි නිල දත්ත සහ TRC අනුමැතීන් මත පදනම් වේ. ගාස්තු, FUP නීති සහ බදු කාලීනව වෙනස් විය හැකි බැවින් සක්‍රිය කිරීමට පෙර නිල App හෝ USSD කේතය හරහා තහවුරු කරගන්න.',
         categories: {
           'All': 'සියල්ල (All)',
           'Mobile': '📱 මොබයිල් (Mobile)',
-          'Home Broadband': '🌐 බ්‍රෝඩ්බෑන්ඩ් (Broadband)',
-          'Dialog TV': '📺 ඩයලොග් TV',
-          'SLT PEOTV': '🎬 පියෝ TV (PEOTV)'
+          'Broadband': '🌐 බ්‍රෝඩ්බෑන්ඩ් (4G/ADSL/Fibre)',
+          'TV': '📺 TV (Dialog TV & PEOTV)'
         },
         billings: {
-          'All': 'සියල්ල (All Billing)',
-          'Prepaid': '💳 පෙරගෙවුම් (Prepaid)',
-          'Postpaid': '🧾 පසුගෙවුම් (Postpaid)'
+          'All': 'සියල්ල',
+          'Prepaid': 'පෙරගෙවුම් (Prepaid)',
+          'Postpaid': 'පසුගෙවුම් (Postpaid)'
+        },
+        subCategories: {
+          'All': 'සියලුම වර්ග',
+          'Combo / All-in-One': 'Combo / All-in-One',
+          'Anytime Data': 'Anytime Data',
+          '5G / Ultra': '5G / Ultra',
+          'Unlimited': 'Unlimited',
+          'Social & Video': 'Social & Video',
+          'Voice & SMS': 'Voice & SMS',
+          'Work & Gaming': 'Work & Gaming',
+          'Fibre / 4G Home': 'Fibre / 4G Home',
+          'TV Channels': 'TV Channels'
         },
         sorts: {
-          'popular': 'ජනප්‍රියතාව අනුව (Popular)',
-          'price-asc': 'මිල: අඩු සිට වැඩි (Low → High)',
-          'price-desc': 'මිල: වැඩි සිට අඩු (High → Low)'
+          'value': 'Best Value / ජනප්‍රිය',
+          'price-asc': 'මිල: අඩු → වැඩි',
+          'price-desc': 'මිල: වැඩි → අඩු',
+          'operator': 'ජාලය අනුව (Operator)'
         }
       },
       en: {
-        subtitle: 'Sri Lanka Mobile, Broadband & TV Package Guide (2026/27)',
-        ussdBtn: 'USSD Codes',
+        subtitle: 'Sri Lanka Mobile, Broadband & TV Directory (Verified Dec 2026 / Jan 2027)',
+        ussdBtn: 'USSD / Hotlines',
         taxBtn: 'Tax Calculator',
-        searchPlaceholder: 'Search package, price (999, 5900), USSD (#678#), PEOTV, Dialog TV, Fibre...',
-        taxToggleLabel: 'Show Est. Tax-Inclusive Price',
-        taxToggleSub: 'For + Tax plans (23.5% / 42.5% tax)',
+        searchPlaceholder: 'Search package, price (988, 1188, 1495), USSD (*550#), TRC code, Youth, Fibre, PEOTV...',
+        taxToggleLabel: 'Show Tax-Inclusive Price (+Tax)',
+        taxToggleSub: 'Broadband ~23.5% | Voice/TV ~42.6%',
+        airtelTitle: 'Filter Airtel Plans by SIM Activation Date',
+        airtelDesc: 'Dial *755# to check if your SIM is eligible for Freedom Packs (activated on or before Aug 29, 2024).',
+        airtelEraTabs: {
+          all: 'All Airtel Plans',
+          legacy: 'Activated On or Before Aug 29, 2024 (Freedom)',
+          new: 'Activated After Aug 29, 2024 (New Youth & 5G)'
+        },
+        airtelEraBadges: {
+          legacy: '≤ Aug 29, 2024 SIM',
+          new: 'After Aug 29, 2024 SIM',
+          both: 'All Airtel SIMs'
+        },
         all: 'All',
         resultsFound: (n) => `${n} packages found`,
+        totalBadge: (n) => `Verified: ${n} Plans`,
         resetFilters: 'Reset Filters',
+        loadMore: (rem) => `Show More Packages (${rem} remaining)`,
         details: 'Details',
         compare: 'Compare',
         compared: 'Selected ✓',
@@ -536,10 +731,10 @@
         voiceSms: 'Voice / Features',
         validity: 'Validity',
         activation: 'Activation',
-        notes: 'FUP / Extra Notes',
-        dialToActivate: '📞 Dial to Activate',
-        dialHotline: '📞 Call Hotline',
-        copyCode: 'Copy Code',
+        notes: 'Notes / TRC Code',
+        activateDial: '📞 Activate',
+        callHotline: '📞 Hotline',
+        copyCode: 'Copy USSD',
         copyWhatsapp: 'Copy for WhatsApp',
         close: 'Close',
         compareTitle: 'Side-by-Side Comparison',
@@ -551,63 +746,81 @@
         emptyTitle: 'No matching packages found',
         emptySub: 'Try adjusting your search keywords or clearing filters.',
         emptyReset: 'Show All Packages',
-        ussdTitle: 'USSD Codes & Customer Hotlines',
+        ussdTitle: 'USSD Codes & Official Hotlines',
         taxTitle: 'Sri Lanka Telecom Tax Calculator',
-        calcPriceLbl: 'Base Package Price (Rs. - Excl. Tax)',
+        calcPriceFwd: 'Base Package Price (Rs. - Excl. Tax)',
+        calcPriceRev: 'Tax-Inclusive Total (Rs. - Incl. Tax)',
         calcTypeLbl: 'Select Service Type',
         calcBaseLbl: 'Base Rental:',
         calcTaxLbl: 'Estimated Taxes:',
-        calcTotalLbl: 'Est. Final Monthly Bill:',
-        calcNote: 'Note: Sri Lanka applies ~23.5% tax on Broadband/Data and ~42.5% (approx.) on Mobile Voice/Postpaid & Pay TV services (VAT, SSCL, Telecom Levy).',
-        footerDisclaimer: 'Disclaimer: Telecom tariffs, channel lineups, FUP rules, and TRCSL taxes may change periodically. Please verify exact reload amounts or monthly rentals via MyDialog, SLT-Mobitel SelfCare, MySLT, Hutch App, or MyAirtel before activating.',
+        calcTotalLbl: 'Final Bill (Tax Incl.):',
+        calcNote: 'Note: Sri Lanka applies ~23.5% tax on Broadband/Data and ~42.6% on Mobile Voice/Postpaid & Pay TV rentals (VAT, SSCL, Telecom Levy).',
+        footerDisclaimer: 'Disclaimer: Package details are verified as of Dec 2026 / Jan 2027 against official operator & TRC publications. Tariffs, FUP policies, and taxes may change; please confirm via official App or USSD before activating.',
         categories: {
-          'All': 'All Services',
+          'All': 'All',
           'Mobile': '📱 Mobile',
-          'Home Broadband': '🌐 Home Broadband',
-          'Dialog TV': '📺 Dialog TV',
-          'SLT PEOTV': '🎬 SLT PEOTV'
+          'Broadband': '🌐 Home Broadband (4G/ADSL/Fibre)',
+          'TV': '📺 TV (Dialog TV & PEOTV)'
         },
         billings: {
-          'All': 'All Billing',
-          'Prepaid': '💳 Prepaid',
-          'Postpaid': '🧾 Postpaid'
+          'All': 'All',
+          'Prepaid': 'Prepaid',
+          'Postpaid': 'Postpaid'
+        },
+        subCategories: {
+          'All': 'All Types',
+          'Combo / All-in-One': 'Combo / All-in-One',
+          'Anytime Data': 'Anytime Data',
+          '5G / Ultra': '5G / Ultra',
+          'Unlimited': 'Unlimited',
+          'Social & Video': 'Social & Video',
+          'Voice & SMS': 'Voice & SMS',
+          'Work & Gaming': 'Work & Gaming',
+          'Fibre / 4G Home': 'Fibre / 4G Home',
+          'TV Channels': 'TV Channels'
         },
         sorts: {
-          'popular': 'Sort: Popularity',
+          'value': 'Sort: Best Value',
           'price-asc': 'Price: Low to High',
-          'price-desc': 'Price: High to Low'
+          'price-desc': 'Price: High to Low',
+          'operator': 'Sort: Operator'
         }
       }
     };
 
     const OPERATOR_STYLES = {
-      'Dialog': { bg: 'bg-[#E40046]', text: 'text-[#E40046]', border: 'border-[#E40046]', hex: '#E40046' },
-      'SLT-Mobitel': { bg: 'bg-[#0056A6]', text: 'text-[#0056A6] dark:text-blue-400', border: 'border-[#0056A6]', hex: '#0056A6' },
-      'Hutch': { bg: 'bg-[#FF6B00]', text: 'text-[#FF6B00]', border: 'border-[#FF6B00]', hex: '#FF6B00' },
-      'Airtel': { bg: 'bg-[#ED1C24]', text: 'text-[#ED1C24]', border: 'border-[#ED1C24]', hex: '#ED1C24' }
+      'Dialog': { bg: 'bg-[#C8102E]', border: 'border-[#C8102E]' },
+      'SLT-Mobitel': { bg: 'bg-[#005EB8]', border: 'border-[#005EB8]' },
+      'Hutch': { bg: 'bg-[#FF6600]', border: 'border-[#FF6600]' },
+      'Airtel': { bg: 'bg-[#ED1C24]', border: 'border-[#ED1C24]' }
     };
 
     const USSD_DATA = [
-      { op: 'Dialog Mobile & TV', color: '#E40046', codes: [{ lbl: 'Packages / Data', code: '#678#' }, { lbl: 'Balance Check', code: '#456#' }, { lbl: 'Dialog TV Menu', code: '#679#' }, { lbl: 'Hotline', code: '1777' }] },
+      { op: 'Dialog Mobile & TV', color: '#C8102E', codes: [{ lbl: 'Packages / Data', code: '#678#' }, { lbl: 'Balance Check', code: '#456#' }, { lbl: 'Dialog TV Menu', code: '#679#' }, { lbl: 'Hotline', code: '1777' }] },
       { op: 'SLT-Mobitel (Mobile)', color: '#00A859', codes: [{ lbl: 'Packages / Data', code: '#170#' }, { lbl: 'Balance Check', code: '*100#' }, { lbl: 'Mobile Hotline', code: '1717' }] },
-      { op: 'SLT Broadband & PEOTV', color: '#6D28D9', codes: [{ lbl: 'SLT 24/7 Hotline', code: '1212' }, { lbl: 'Self-Care App', code: 'MySLT App', noDial: true }] },
-      { op: 'Hutch', color: '#FF6B00', codes: [{ lbl: 'Data & Cliq', code: '*131#' }, { lbl: 'Voice & Combo', code: '*109#' }, { lbl: 'Balance Check', code: '*344#' }, { lbl: 'Hotline', code: '1788' }] },
-      { op: 'Airtel', color: '#ED1C24', codes: [{ lbl: 'Packages Menu', code: '*550#' }, { lbl: 'Hotline', code: '1755' }] }
+      { op: 'SLT Broadband & PEOTV', color: '#005EB8', codes: [{ lbl: '24/7 SLT Hotline', code: '1212' }, { lbl: 'Self-Care App', code: 'MySLT App', noDial: true }] },
+      { op: 'Hutch', color: '#FF6600', codes: [{ lbl: 'Packages & Cliq', code: '*131#' }, { lbl: 'Voice & Combo', code: '*109#' }, { lbl: 'Balance Check', code: '*344#' }, { lbl: 'Hotline', code: '1788' }] },
+      { op: 'Airtel', color: '#ED1C24', codes: [{ lbl: 'Packages Menu', code: '*550#' }, { lbl: 'Freedom Eligibility', code: '*755#' }, { lbl: 'Hotline', code: '555' }] }
     ];
 
     // =========================================================================
     // 3. STATE & HELPERS
     // =========================================================================
+    const PAGE_SIZE = 24;
     let state = {
       lang: 'si',
       search: '',
       category: 'All',
       billing: 'All',
       operator: 'All',
-      sort: 'popular',
+      airtelSimEra: 'all',
+      subCategory: 'All',
+      sort: 'value',
       showTaxIncl: false,
+      visibleCount: PAGE_SIZE,
       compareIds: [],
-      currentDetailId: null
+      currentDetailId: null,
+      calcMode: 'forward'
     };
 
     function encodeTel(code) {
@@ -615,13 +828,20 @@
     }
 
     function getEstTaxInclPrice(pkg) {
-      if (pkg.taxIncluded) return pkg.price;
-      const rate = pkg.taxRate || 0.235;
-      return Math.round(pkg.price * (1 + rate));
+      if (pkg.exactTaxIncl) return pkg.exactTaxIncl;
+      if (pkg.taxIncluded || !pkg.price) return pkg.price;
+      return Math.round(pkg.price * (1 + (pkg.taxRate || 0.235)));
     }
 
     function formatRs(num) {
       return 'Rs. ' + Number(num).toLocaleString('en-US');
+    }
+
+    function getCardAccent(pkg) {
+      if (pkg.category === 'TV' && pkg.operator === 'Dialog') return { bg: 'bg-[#8B1D41]', label: 'Dialog TV' };
+      if (pkg.category === 'TV' && pkg.operator === 'SLT-Mobitel') return { bg: 'bg-[#00338D]', label: 'SLT PEOTV' };
+      if (pkg.category === 'Mobile' && pkg.operator === 'SLT-Mobitel') return { bg: 'bg-[#00A859]', label: 'SLT-Mobitel' };
+      return { bg: OPERATOR_STYLES[pkg.operator].bg, label: pkg.operator };
     }
 
     function showToast(msg) {
@@ -629,7 +849,7 @@
       document.getElementById('toast-msg').textContent = msg;
       toast.classList.remove('hidden');
       clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2500);
+      window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
     }
 
     function copyTextToClipboard(text, successMsg) {
@@ -657,8 +877,13 @@
         if (state.category !== 'All' && pkg.category !== state.category) return false;
         if (state.billing !== 'All' && pkg.billing !== state.billing) return false;
         if (state.operator !== 'All' && pkg.operator !== state.operator) return false;
+        if (state.operator === 'Airtel' && state.airtelSimEra !== 'all') {
+          if (state.airtelSimEra === 'legacy' && pkg.airtelSimEra !== 'legacy' && pkg.airtelSimEra !== 'both') return false;
+          if (state.airtelSimEra === 'new' && pkg.airtelSimEra !== 'new' && pkg.airtelSimEra !== 'both') return false;
+        }
+        if (state.subCategory !== 'All' && pkg.subCategory !== state.subCategory) return false;
         if (q) {
-          const hay = `${pkg.name} ${pkg.operator} ${pkg.category} ${pkg.billing} ${pkg.price} ${getEstTaxInclPrice(pkg)} ${pkg.data} ${pkg.voice} ${pkg.validity} ${pkg.ussd} ${pkg.activationNote} ${pkg.notes} ${pkg.tags.join(' ')}`.toLowerCase();
+          const hay = `${pkg.name} ${pkg.operator} ${pkg.category} ${pkg.subCategory} ${pkg.billing} ${pkg.price} ${pkg.priceLabel || ''} ${getEstTaxInclPrice(pkg)} ${pkg.data} ${pkg.voice} ${pkg.validity} ${pkg.ussd} ${pkg.trc} ${pkg.notes} ${pkg.badge} ${pkg.airtelSimEra || ''}`.toLowerCase();
           return hay.includes(q);
         }
         return true;
@@ -667,9 +892,10 @@
       list.sort((a, b) => {
         const pA = state.showTaxIncl ? getEstTaxInclPrice(a) : a.price;
         const pB = state.showTaxIncl ? getEstTaxInclPrice(b) : b.price;
-        if (state.sort === 'price-asc') return pA - pB;
+        if (state.sort === 'price-asc') return (pA || 999999) - (pB || 999999);
         if (state.sort === 'price-desc') return pB - pA;
-        return (b.popular ? 1 : 0) - (a.popular ? 1 : 0) || pA - pB;
+        if (state.sort === 'operator') return a.operator.localeCompare(b.operator) || pA - pB;
+        return (b.popular ? 1 : 0) - (a.popular ? 1 : 0) || (pA || 999999) - (pB || 999999);
       });
       return list;
     }
@@ -683,6 +909,9 @@
       document.getElementById('search-input').placeholder = t.searchPlaceholder;
       document.getElementById('tax-toggle-label').textContent = t.taxToggleLabel;
       document.getElementById('tax-toggle-sub').textContent = t.taxToggleSub;
+      document.getElementById('airtel-banner-title').textContent = t.airtelTitle;
+      document.getElementById('airtel-banner-desc').textContent = t.airtelDesc;
+      document.getElementById('total-badge').textContent = t.totalBadge(PACKAGES.length);
       document.getElementById('reset-filters-btn').textContent = t.resetFilters;
       document.getElementById('empty-title').textContent = t.emptyTitle;
       document.getElementById('empty-sub').textContent = t.emptySub;
@@ -695,64 +924,68 @@
       document.getElementById('compare-open-btn').textContent = t.compareOpen;
       document.getElementById('ussd-modal-title').textContent = t.ussdTitle;
       document.getElementById('tax-modal-title').textContent = t.taxTitle;
-      document.getElementById('calc-price-label').textContent = t.calcPriceLbl;
+      document.getElementById('calc-price-label').textContent = state.calcMode === 'forward' ? t.calcPriceFwd : t.calcPriceRev;
       document.getElementById('calc-type-label').textContent = t.calcTypeLbl;
       document.getElementById('calc-res-base-lbl').textContent = t.calcBaseLbl;
       document.getElementById('calc-res-tax-lbl').textContent = t.calcTaxLbl;
       document.getElementById('calc-res-total-lbl').textContent = t.calcTotalLbl;
       document.getElementById('calc-note').textContent = t.calcNote;
 
-      const sortSel = document.getElementById('sort-select');
-      sortSel.innerHTML = Object.entries(t.sorts).map(([val, label]) =>
+      document.getElementById('sort-select').innerHTML = Object.entries(t.sorts).map(([val, label]) =>
         `<option value="${val}" ${state.sort === val ? 'selected' : ''}>${label}</option>`
       ).join('');
     }
 
-    function renderCategoryTabs() {
+    function renderFilterControls() {
       const t = I18N[state.lang];
+
+      // Airtel SIM Era Filter Bar visibility & pills
+      const airtelBanner = document.getElementById('airtel-info-banner');
+      airtelBanner.classList.toggle('hidden', state.operator !== 'Airtel');
+      if (state.operator === 'Airtel') {
+        document.getElementById('airtel-era-tabs').innerHTML = Object.entries(t.airtelEraTabs).map(([key, label]) => {
+          const active = state.airtelSimEra === key;
+          let cls = 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-red-200 dark:border-red-800/70 hover:bg-red-100/70 dark:hover:bg-red-900/40';
+          if (active) {
+            cls = key === 'legacy'
+              ? 'bg-amber-600 text-white border-amber-600 shadow-sm'
+              : key === 'new'
+                ? 'bg-[#ED1C24] text-white border-[#ED1C24] shadow-sm'
+                : 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 border-slate-900 dark:border-white shadow-sm';
+          }
+          return `<button onclick="setAirtelSimEra('${key}')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold border transition ${cls}">${label}</button>`;
+        }).join('');
+      }
+
+      // Main Category Tabs
       document.getElementById('category-tabs').innerHTML = Object.entries(t.categories).map(([key, label]) => {
         const active = state.category === key;
-        return `
-          <button onclick="setCategory('${key}')" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition ${
-            active
-              ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm'
-              : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
-          }">
-            ${label}
-          </button>
-        `;
+        return `<button onclick="setCategory('${key}')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition ${
+          active ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300'
+        }">${label}</button>`;
       }).join('');
-    }
 
-    function renderBillingPills() {
-      const t = I18N[state.lang];
+      // Billing Pills
       document.getElementById('billing-pills').innerHTML = Object.entries(t.billings).map(([key, label]) => {
         const active = state.billing === key;
-        let cls = 'bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300';
+        let cls = 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white';
         if (active) {
-          cls = key === 'Prepaid'
-            ? 'bg-emerald-600 text-white shadow-sm'
-            : key === 'Postpaid'
-              ? 'bg-indigo-600 text-white shadow-sm'
-              : 'bg-blue-600 text-white shadow-sm';
+          cls = key === 'Prepaid' ? 'bg-emerald-600 text-white shadow-sm'
+            : key === 'Postpaid' ? 'bg-indigo-600 text-white shadow-sm'
+            : 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm';
         }
-        return `
-          <button onclick="setBilling('${key}')" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold transition ${cls}">
-            ${label}
-          </button>
-        `;
+        return `<button onclick="setBilling('${key}')" class="px-3 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap transition ${cls}">${label}</button>`;
       }).join('');
-    }
 
-    function renderOperatorChips() {
-      const t = I18N[state.lang];
+      // Operator Chips with live counts
       const ops = ['All', 'Dialog', 'SLT-Mobitel', 'Hutch', 'Airtel'];
       const q = state.search.trim().toLowerCase();
       const baseFiltered = PACKAGES.filter(pkg => {
         if (state.category !== 'All' && pkg.category !== state.category) return false;
         if (state.billing !== 'All' && pkg.billing !== state.billing) return false;
+        if (state.subCategory !== 'All' && pkg.subCategory !== state.subCategory) return false;
         if (q) {
-          const hay = `${pkg.name} ${pkg.operator} ${pkg.category} ${pkg.billing} ${pkg.price} ${pkg.data} ${pkg.voice} ${pkg.ussd} ${pkg.notes}`.toLowerCase();
+          const hay = `${pkg.name} ${pkg.operator} ${pkg.category} ${pkg.subCategory} ${pkg.billing} ${pkg.price} ${pkg.data} ${pkg.voice} ${pkg.ussd} ${pkg.trc} ${pkg.notes}`.toLowerCase();
           return hay.includes(q);
         }
         return true;
@@ -766,13 +999,20 @@
           ? (op === 'All' ? 'bg-blue-600 text-white border-blue-600 shadow-sm' : `${style.bg} text-white ${style.border} shadow-sm`)
           : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700';
         const dot = op !== 'All' && !active ? `<span class="w-2 h-2 rounded-full ${style.bg}"></span>` : '';
-        return `
-          <button onclick="setOperator('${op}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition ${btnClass}">
-            ${dot}
-            <span>${op === 'All' ? t.all : op}</span>
-            <span class="px-1.5 py-0.5 rounded-full text-[10px] ${active ? 'bg-white/20 text-white' : 'bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-300'}">${count}</span>
-          </button>
-        `;
+        return `<button onclick="setOperator('${op}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border transition ${btnClass}">
+          ${dot}<span>${op === 'All' ? t.all : op}</span>
+          <span class="px-1.5 py-0.5 rounded-full text-[10px] ${active ? 'bg-white/20 text-white' : 'bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-300'}">${count}</span>
+        </button>`;
+      }).join('');
+
+      // Sub-Category Chips
+      document.getElementById('subcategory-chips').innerHTML = Object.entries(t.subCategories).map(([key, label]) => {
+        const active = state.subCategory === key;
+        return `<button onclick="setSubCategory('${key}')" class="px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap border transition ${
+          active
+            ? 'bg-blue-600 text-white border-blue-600 shadow-sm'
+            : 'bg-slate-50 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700'
+        }">${label}</button>`;
       }).join('');
     }
 
@@ -782,29 +1022,43 @@
       const grid = document.getElementById('packages-grid');
       const empty = document.getElementById('empty-state');
       const resetBtn = document.getElementById('reset-filters-btn');
+      const loadMoreWrap = document.getElementById('load-more-wrap');
+      const loadMoreBtn = document.getElementById('load-more-btn');
 
       document.getElementById('results-count').textContent = t.resultsFound(list.length);
-      const hasFilters = state.search || state.category !== 'All' || state.billing !== 'All' || state.operator !== 'All';
+      const hasFilters = state.search || state.category !== 'All' || state.billing !== 'All' || state.operator !== 'All' || state.airtelSimEra !== 'all' || state.subCategory !== 'All';
       resetBtn.classList.toggle('hidden', !hasFilters);
 
       if (list.length === 0) {
         grid.innerHTML = '';
         empty.classList.remove('hidden');
+        loadMoreWrap.classList.add('hidden');
         return;
       }
 
       empty.classList.add('hidden');
-      grid.innerHTML = list.map(pkg => {
-        const isPeo = pkg.category === 'SLT PEOTV';
-        const accentBg = isPeo ? 'bg-peotv' : OPERATOR_STYLES[pkg.operator].bg;
+      const visibleList = list.slice(0, state.visibleCount);
+      const remaining = list.length - visibleList.length;
+
+      if (remaining > 0) {
+        loadMoreWrap.classList.remove('hidden');
+        loadMoreBtn.textContent = t.loadMore(remaining);
+      } else {
+        loadMoreWrap.classList.add('hidden');
+      }
+
+      grid.innerHTML = visibleList.map(pkg => {
+        const accent = getCardAccent(pkg);
         const isCompared = state.compareIds.includes(pkg.id);
         const estFinal = getEstTaxInclPrice(pkg);
 
-        // Price display
-        let mainPrice = formatRs(pkg.price);
+        // Price formatting
+        let mainPrice = pkg.priceLabel ? pkg.priceLabel : formatRs(pkg.price);
         let taxBadge = '';
         let subPriceNote = '';
-        if (pkg.taxIncluded) {
+        if (pkg.price === 0 && pkg.priceLabel) {
+          taxBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-200">${pkg.taxIncluded ? t.taxIncluded : t.plusTax}</span>`;
+        } else if (pkg.taxIncluded) {
           taxBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300">${t.taxIncluded}</span>`;
         } else if (state.showTaxIncl) {
           mainPrice = formatRs(estFinal);
@@ -815,52 +1069,66 @@
           subPriceNote = `<div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${t.estTaxIncl}: ~${formatRs(estFinal)}</div>`;
         }
 
-        // Billing Badge
         const billingBadge = pkg.billing === 'Prepaid'
           ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-800">Prepaid</span>`
           : `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-indigo-50 text-indigo-700 border border-indigo-200 dark:bg-indigo-950/50 dark:text-indigo-300 dark:border-indigo-800">Postpaid</span>`;
 
-        // Dial button label
-        const isUssd = pkg.ussd.includes('#') || pkg.ussd.includes('*');
-        const dialLabel = isUssd ? `${t.dialToActivate} (${pkg.ussd})` : `${t.dialHotline} (${pkg.ussd})`;
+        const extraBadge = pkg.badge
+          ? `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-red-100 text-red-700 dark:bg-red-950/70 dark:text-red-300">${pkg.badge}</span>`
+          : '';
+
+        let simEraBadge = '';
+        if (pkg.operator === 'Airtel' && pkg.airtelSimEra) {
+          const eraLabel = t.airtelEraBadges[pkg.airtelSimEra];
+          const eraCls = pkg.airtelSimEra === 'legacy'
+            ? 'bg-amber-100 text-amber-800 border border-amber-300 dark:bg-amber-950/70 dark:text-amber-300 dark:border-amber-700'
+            : pkg.airtelSimEra === 'new'
+              ? 'bg-rose-100 text-rose-800 border border-rose-300 dark:bg-rose-950/70 dark:text-rose-300 dark:border-rose-700'
+              : 'bg-blue-100 text-blue-800 border border-blue-300 dark:bg-blue-950/70 dark:text-blue-300 dark:border-blue-700';
+          simEraBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold ${eraCls}">${eraLabel}</span>`;
+        }
+
+        const isMobileUssd = pkg.category === 'Mobile' || pkg.ussd.includes('#') || pkg.ussd.includes('*');
+        const dialBtnText = isMobileUssd ? `${t.activateDial} ${pkg.ussd}` : `${t.callHotline} ${pkg.ussd}`;
 
         return `
           <article class="card-hover bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md overflow-hidden flex flex-col">
-            <div class="h-1.5 w-full ${accentBg}"></div>
-
-            <div class="p-4 sm:p-5 flex-1 flex flex-col">
+            <div class="h-1.5 w-full ${accent.bg}"></div>
+            <div class="p-4 flex-1 flex flex-col">
               <!-- Top Badges -->
-              <div class="flex items-center justify-between gap-2 mb-2.5 flex-wrap">
-                <div class="flex items-center gap-1.5">
-                  <span class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold text-white ${accentBg}">
-                    ${isPeo ? 'SLT PEOTV' : pkg.operator}
+              <div class="flex items-center justify-between gap-1.5 mb-2 flex-wrap">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold text-white ${accent.bg}">
+                    ${accent.label}
                   </span>
                   ${billingBadge}
+                  ${simEraBadge}
+                  ${extraBadge}
                 </div>
-                <span class="px-2 py-0.5 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                  ${pkg.category}
+                <span class="px-2 py-0.5 rounded-lg text-[10px] font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                  ${pkg.subCategory}
                 </span>
               </div>
 
-              <!-- Package Name -->
-              <h3 class="text-base font-extrabold text-slate-900 dark:text-white leading-snug mb-2">
+              <!-- Name -->
+              <h3 class="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white leading-snug mb-2">
                 ${pkg.name}
               </h3>
 
-              <!-- Price Block -->
-              <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 mb-3">
+              <!-- Price -->
+              <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-100 dark:border-slate-700/60 mb-3">
                 <div class="flex items-baseline justify-between gap-2 flex-wrap">
-                  <span class="text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">${mainPrice}</span>
+                  <span class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white tracking-tight">${mainPrice}</span>
                   ${taxBadge}
                 </div>
                 ${subPriceNote}
               </div>
 
-              <!-- Specs -->
-              <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 mb-3.5 flex-1">
+              <!-- Details -->
+              <div class="space-y-1.5 text-xs text-slate-600 dark:text-slate-300 mb-3 flex-1">
                 <div class="flex items-start gap-2">
                   <span class="text-blue-500 font-bold">⚡</span>
-                  <span class="font-semibold text-slate-800 dark:text-slate-100">${pkg.data}</span>
+                  <span class="text-sm font-extrabold text-slate-900 dark:text-white leading-snug">${pkg.data}</span>
                 </div>
                 <div class="flex items-start gap-2">
                   <span class="text-emerald-500 font-bold">📞</span>
@@ -868,15 +1136,15 @@
                 </div>
                 <div class="flex items-center justify-between pt-1 text-[11px] text-slate-500 dark:text-slate-400">
                   <span>⏱ ${pkg.validity}</span>
-                  <span class="truncate max-w-[65%]" title="${pkg.activationNote}">ℹ️ ${pkg.activationNote}</span>
+                  ${pkg.trc ? `<span class="font-mono text-[10px] px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800">${pkg.trc}</span>` : ''}
                 </div>
               </div>
 
-              <!-- Dedicated One-Tap USSD / Hotline Activation Box -->
-              <div class="p-2.5 rounded-xl bg-blue-50/70 dark:bg-slate-800/90 border border-blue-100 dark:border-slate-700 mb-3">
+              <!-- One-Tap USSD Activate + Copy Strip -->
+              <div class="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/90 border border-slate-200/80 dark:border-slate-700 mb-2.5">
                 <div class="flex items-center gap-1.5">
-                  <a href="${encodeTel(pkg.ussd)}" class="flex-1 text-center px-3 py-2 rounded-lg text-xs font-extrabold text-white ${accentBg} hover:opacity-90 shadow-sm transition">
-                    ${dialLabel}
+                  <a href="${encodeTel(pkg.ussd)}" class="flex-1 text-center px-2.5 py-2 rounded-lg text-xs font-extrabold text-white ${accent.bg} hover:opacity-90 shadow-sm transition">
+                    ${dialBtnText}
                   </a>
                   <button onclick="copyUssdCode('${pkg.ussd}')" title="${t.copyCode}" class="px-2.5 py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-600 transition shrink-0">
                     📋
@@ -884,15 +1152,13 @@
                 </div>
               </div>
 
-              <!-- Bottom Action Row (Details, Compare, WhatsApp Copy) -->
+              <!-- Bottom Actions -->
               <div class="grid grid-cols-3 gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-800">
                 <button onclick="openDetailsModal('${pkg.id}')" class="px-2 py-2 rounded-xl text-[11px] font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition">
                   ${t.details}
                 </button>
                 <button onclick="toggleCompare('${pkg.id}')" class="px-2 py-2 rounded-xl text-[11px] font-bold transition ${
-                  isCompared
-                    ? 'bg-blue-600 text-white hover:bg-blue-700'
-                    : 'bg-blue-50 text-blue-700 hover:bg-blue-100 dark:bg-blue-950/50 dark:text-blue-300'
+                  isCompared ? 'bg-blue-600 text-white hover:bg-blue-700' : 'bg-blue-50 text-blue-700 hover:bg-blue-100 dark:bg-blue-950/50 dark:text-blue-300'
                 }">
                   ${isCompared ? t.compared : '+ ' + t.compare}
                 </button>
@@ -917,10 +1183,10 @@
       itemsContainer.innerHTML = state.compareIds.map(id => {
         const pkg = PACKAGES.find(p => p.id === id);
         if (!pkg) return '';
-        const bg = pkg.category === 'SLT PEOTV' ? 'bg-peotv' : OPERATOR_STYLES[pkg.operator].bg;
+        const accent = getCardAccent(pkg);
         return `
           <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-800 dark:bg-slate-700 border border-slate-600 text-xs">
-            <span class="w-2 h-2 rounded-full ${bg}"></span>
+            <span class="w-2 h-2 rounded-full ${accent.bg}"></span>
             <span class="font-semibold max-w-[120px] truncate">${pkg.name}</span>
             <button onclick="toggleCompare('${pkg.id}')" class="text-slate-400 hover:text-white ml-1">&times;</button>
           </div>
@@ -930,20 +1196,19 @@
 
     function renderAll() {
       renderStaticTranslations();
-      renderCategoryTabs();
-      renderBillingPills();
-      renderOperatorChips();
+      renderFilterControls();
       renderPackages();
       renderCompareBar();
     }
 
     // =========================================================================
-    // 5. EVENT HANDLERS & ACTIONS
+    // 5. EVENT HANDLERS
     // =========================================================================
     function handleSearch(val) {
       state.search = val;
+      state.visibleCount = PAGE_SIZE;
       document.getElementById('clear-search-btn').classList.toggle('hidden', !val);
-      renderOperatorChips();
+      renderFilterControls();
       renderPackages();
     }
 
@@ -952,89 +1217,58 @@
       handleSearch('');
     }
 
-    function setCategory(cat) {
-      state.category = cat;
-      renderCategoryTabs();
-      renderOperatorChips();
-      renderPackages();
-    }
-
-    function setBilling(bill) {
-      state.billing = bill;
-      renderBillingPills();
-      renderOperatorChips();
-      renderPackages();
-    }
-
-    function setOperator(op) {
-      state.operator = op;
-      renderOperatorChips();
-      renderPackages();
-    }
-
-    function handleSort(val) {
-      state.sort = val;
-      renderPackages();
-    }
-
-    function toggleTaxDisplay() {
-      state.showTaxIncl = document.getElementById('tax-toggle').checked;
-      renderPackages();
-    }
+    function setCategory(cat) { state.category = cat; state.visibleCount = PAGE_SIZE; renderFilterControls(); renderPackages(); }
+    function setBilling(bill) { state.billing = bill; state.visibleCount = PAGE_SIZE; renderFilterControls(); renderPackages(); }
+    function setOperator(op) { state.operator = op; if (op !== 'Airtel') state.airtelSimEra = 'all'; state.visibleCount = PAGE_SIZE; renderFilterControls(); renderPackages(); }
+    function setAirtelSimEra(era) { state.airtelSimEra = era; state.visibleCount = PAGE_SIZE; renderFilterControls(); renderPackages(); }
+    function setSubCategory(sub) { state.subCategory = sub; state.visibleCount = PAGE_SIZE; renderFilterControls(); renderPackages(); }
+    function handleSort(val) { state.sort = val; renderPackages(); }
+    function toggleTaxDisplay() { state.showTaxIncl = document.getElementById('tax-toggle').checked; renderPackages(); }
+    function loadMorePackages() { state.visibleCount += PAGE_SIZE; renderPackages(); }
 
     function resetAllFilters() {
       state.search = '';
       state.category = 'All';
       state.billing = 'All';
       state.operator = 'All';
+      state.airtelSimEra = 'all';
+      state.subCategory = 'All';
+      state.visibleCount = PAGE_SIZE;
       document.getElementById('search-input').value = '';
       document.getElementById('clear-search-btn').classList.add('hidden');
       renderAll();
     }
 
-    function toggleLanguage() {
-      state.lang = state.lang === 'si' ? 'en' : 'si';
-      renderAll();
-    }
-
-    function toggleTheme() {
-      const html = document.documentElement;
-      if (html.classList.contains('dark')) {
-        html.classList.remove('dark');
-        html.classList.add('light');
-      } else {
-        html.classList.remove('light');
-        html.classList.add('dark');
-      }
-    }
-
-    function copyUssdCode(code) {
-      copyTextToClipboard(code, I18N[state.lang].codeCopiedToast(code));
-    }
+    function toggleLanguage() { state.lang = state.lang === 'si' ? 'en' : 'si'; renderAll(); }
+    function toggleTheme() { document.documentElement.classList.toggle('dark'); document.documentElement.classList.toggle('light'); }
+    function copyUssdCode(code) { copyTextToClipboard(code, I18N[state.lang].codeCopiedToast(code)); }
 
     function copyPackageById(id) {
       const pkg = PACKAGES.find(p => p.id === id);
       if (!pkg) return;
       const estFinal = getEstTaxInclPrice(pkg);
-      const priceText = pkg.taxIncluded
-        ? `${formatRs(pkg.price)} (Tax Included)`
-        : `${formatRs(pkg.price)} + Tax (Est. ${formatRs(estFinal)} Tax Incl.)`;
+      const priceText = pkg.priceLabel
+        ? `${pkg.priceLabel} (${pkg.taxIncluded ? 'Tax Included' : '+ Tax'})`
+        : pkg.taxIncluded
+          ? `${formatRs(pkg.price)} (Tax Included)`
+          : `${formatRs(pkg.price)} + Tax (Est. ${formatRs(estFinal)} Tax Incl.)`;
 
       const text = `📱 *${pkg.operator} — ${pkg.name}*\n` +
-        `📂 Category: ${pkg.category} (${pkg.billing})\n` +
+        `📂 ${pkg.category} • ${pkg.billing} (${pkg.subCategory})\n` +
         `💰 Price: ${priceText}\n` +
         `⚡ Data/Channels: ${pkg.data}\n` +
         `📞 Voice/Info: ${pkg.voice}\n` +
         `⏱ Validity: ${pkg.validity}\n` +
-        `📲 USSD / Activate: ${pkg.ussd} (${pkg.activationNote})\n` +
+        `📲 Dial/Activate: ${pkg.ussd}\n` +
+        (pkg.trc ? `🔖 TRC: ${pkg.trc}\n` : '') +
         `ℹ️ Note: ${pkg.notes}\n` +
-        `— SL Telecom Hub (by Shehan Sathmika)`;
+        `— via SL Telecom Hub - Shehan Sathmika`;
 
       copyTextToClipboard(text, I18N[state.lang].copiedToast);
     }
 
     // =========================================================================
-    // 6. MODALS (DETAILS, COMPARE, USSD, TAX)
+    // 6. MODALS & TAX CALCULATOR (FORWARD + REVERSE)
     // =========================================================================
     function toggleCompare(id) {
       const idx = state.compareIds.indexOf(id);
@@ -1051,25 +1285,21 @@
       renderCompareBar();
     }
 
-    function clearCompare() {
-      state.compareIds = [];
-      renderPackages();
-      renderCompareBar();
-    }
+    function clearCompare() { state.compareIds = []; renderPackages(); renderCompareBar(); }
 
     function openDetailsModal(id) {
       const pkg = PACKAGES.find(p => p.id === id);
       if (!pkg) return;
       state.currentDetailId = id;
       const t = I18N[state.lang];
-      const bg = pkg.category === 'SLT PEOTV' ? 'bg-peotv' : OPERATOR_STYLES[pkg.operator].bg;
+      const accent = getCardAccent(pkg);
       const estFinal = getEstTaxInclPrice(pkg);
 
       const header = document.getElementById('details-modal-header');
-      header.className = `p-5 text-white flex items-start justify-between gap-3 ${bg}`;
+      header.className = `p-5 text-white flex items-start justify-between gap-3 ${accent.bg}`;
       header.innerHTML = `
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider opacity-90">${pkg.operator} • ${pkg.category} • ${pkg.billing}</span>
+          <span class="text-xs font-bold uppercase tracking-wider opacity-90">${accent.label} • ${pkg.category} • ${pkg.billing}</span>
           <h2 class="text-xl font-extrabold mt-0.5">${pkg.name}</h2>
         </div>
         <button onclick="closeModal('details-modal')" class="p-1.5 rounded-xl bg-white/20 hover:bg-white/30 text-white transition">
@@ -1081,18 +1311,17 @@
         <div class="grid grid-cols-2 gap-3">
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
             <div class="text-[11px] text-slate-500 dark:text-slate-400">${t.basePrice}</div>
-            <div class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">${formatRs(pkg.price)}</div>
+            <div class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">${pkg.priceLabel || formatRs(pkg.price)}</div>
             <div class="text-[11px] font-bold mt-1 ${pkg.taxIncluded ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}">
               ${pkg.taxIncluded ? t.taxIncluded : t.plusTax}
             </div>
           </div>
           <div class="p-3.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800/60">
             <div class="text-[11px] text-blue-700 dark:text-blue-300">${t.estTaxIncl}</div>
-            <div class="text-xl font-extrabold text-blue-800 dark:text-blue-200 mt-0.5">${formatRs(estFinal)}</div>
+            <div class="text-xl font-extrabold text-blue-800 dark:text-blue-200 mt-0.5">${pkg.price ? formatRs(estFinal) : (pkg.priceLabel || '-')}</div>
             <div class="text-[11px] text-blue-600 dark:text-blue-400 mt-1">${pkg.validity}</div>
           </div>
         </div>
-
         <div class="space-y-3 pt-1">
           <div class="border-b border-slate-100 dark:border-slate-800 pb-2.5">
             <div class="text-xs font-bold text-slate-400 uppercase">${t.dataQuota}</div>
@@ -1105,17 +1334,16 @@
           <div class="border-b border-slate-100 dark:border-slate-800 pb-2.5">
             <div class="text-xs font-bold text-slate-400 uppercase">${t.activation}</div>
             <div class="flex items-center justify-between gap-2 mt-1.5">
-              <span class="font-semibold text-blue-600 dark:text-blue-400">${pkg.activationNote}</span>
-              <a href="${encodeTel(pkg.ussd)}" class="px-3 py-1.5 rounded-lg text-xs font-extrabold text-white ${bg} shrink-0">📞 ${pkg.ussd}</a>
+              <span class="font-semibold text-blue-600 dark:text-blue-400">USSD / Hotline: ${pkg.ussd}</span>
+              <a href="${encodeTel(pkg.ussd)}" class="px-3 py-1.5 rounded-lg text-xs font-extrabold text-white ${accent.bg} shrink-0">📞 ${pkg.ussd}</a>
             </div>
           </div>
           <div>
             <div class="text-xs font-bold text-slate-400 uppercase">${t.notes}</div>
-            <div class="text-slate-600 dark:text-slate-300 mt-0.5 leading-relaxed">${pkg.notes}</div>
+            <div class="text-slate-600 dark:text-slate-300 mt-0.5 leading-relaxed">${pkg.notes} ${pkg.trc ? `<span class="inline-block ml-1 px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono text-[11px]">${pkg.trc}</span>` : ''}</div>
           </div>
         </div>
       `;
-
       document.getElementById('details-modal').classList.remove('hidden');
     }
 
@@ -1125,15 +1353,15 @@
       if (selected.length === 0) return;
 
       const rows = [
-        { label: 'Operator', fn: p => `<span class="px-2 py-0.5 rounded-md text-xs font-bold text-white ${p.category === 'SLT PEOTV' ? 'bg-peotv' : OPERATOR_STYLES[p.operator].bg}">${p.operator}</span>` },
-        { label: 'Category', fn: p => `${p.category} (${p.billing})` },
-        { label: t.basePrice, fn: p => `<span class="font-bold">${formatRs(p.price)}</span> <span class="text-[11px] text-slate-500">(${p.taxIncluded ? t.taxIncluded : t.plusTax})</span>` },
-        { label: t.estTaxIncl, fn: p => `<span class="font-extrabold text-blue-600 dark:text-blue-400">${formatRs(getEstTaxInclPrice(p))}</span>` },
+        { label: 'Operator', fn: p => `<span class="px-2 py-0.5 rounded-md text-xs font-bold text-white ${getCardAccent(p).bg}">${getCardAccent(p).label}</span>` },
+        { label: 'Type', fn: p => `${p.category} • ${p.billing} (${p.subCategory})` },
+        { label: t.basePrice, fn: p => `<span class="font-bold">${p.priceLabel || formatRs(p.price)}</span> <span class="text-[11px] text-slate-500">(${p.taxIncluded ? t.taxIncluded : t.plusTax})</span>` },
+        { label: t.estTaxIncl, fn: p => `<span class="font-extrabold text-blue-600 dark:text-blue-400">${p.price ? formatRs(getEstTaxInclPrice(p)) : (p.priceLabel || '-')}</span>` },
         { label: t.dataQuota, fn: p => `<span class="font-semibold">${p.data}</span>` },
         { label: t.voiceSms, fn: p => p.voice },
         { label: t.validity, fn: p => p.validity },
         { label: 'USSD / Dial', fn: p => `<a href="${encodeTel(p.ussd)}" class="inline-block px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold">📞 ${p.ussd}</a>` },
-        { label: t.notes, fn: p => `<span class="text-xs text-slate-500 dark:text-slate-400">${p.notes}</span>` }
+        { label: t.notes, fn: p => `<span class="text-xs text-slate-500 dark:text-slate-400">${p.notes} ${p.trc ? `(${p.trc})` : ''}</span>` }
       ];
 
       document.getElementById('compare-modal-body').innerHTML = `
@@ -1187,28 +1415,40 @@
       document.getElementById('tax-modal').classList.remove('hidden');
     }
 
-    function calculateTax() {
-      const base = parseFloat(document.getElementById('calc-base-price').value) || 0;
-      const rate = parseFloat(document.getElementById('calc-service-type').value) || 0.235;
-      const tax = Math.round(base * rate);
-      const total = Math.round(base + tax);
+    function setCalcMode(mode) {
+      state.calcMode = mode;
+      const fwdBtn = document.getElementById('calc-mode-fwd');
+      const revBtn = document.getElementById('calc-mode-rev');
+      const activeCls = 'py-2 rounded-lg text-xs font-bold bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm transition';
+      const inactiveCls = 'py-2 rounded-lg text-xs font-bold text-slate-600 dark:text-slate-300 transition';
+      fwdBtn.className = mode === 'forward' ? activeCls : inactiveCls;
+      revBtn.className = mode === 'reverse' ? activeCls : inactiveCls;
+      renderStaticTranslations();
+      calculateTax();
+    }
 
+    function calculateTax() {
+      const inputVal = parseFloat(document.getElementById('calc-base-price').value) || 0;
+      const rate = parseFloat(document.getElementById('calc-service-type').value) || 0.235;
+      let base, tax, total;
+      if (state.calcMode === 'forward') {
+        base = inputVal;
+        tax = Math.round(base * rate);
+        total = Math.round(base + tax);
+      } else {
+        total = inputVal;
+        base = Math.round(total / (1 + rate));
+        tax = Math.round(total - base);
+      }
       document.getElementById('calc-res-base').textContent = formatRs(base);
       document.getElementById('calc-res-tax').textContent = '+ ' + formatRs(tax);
       document.getElementById('calc-res-total').textContent = formatRs(total);
     }
 
-    function closeModal(id) {
-      document.getElementById(id).classList.add('hidden');
-    }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function closeModalOnBackdrop(e, id) { if (e.target.id === id) closeModal(id); }
 
-    function closeModalOnBackdrop(e, id) {
-      if (e.target.id === id) closeModal(id);
-    }
-
-    window.addEventListener('DOMContentLoaded', () => {
-      renderAll();
-    });
+    window.addEventListener('DOMContentLoaded', () => { renderAll(); });
   </script>
 </body>
 </html>
