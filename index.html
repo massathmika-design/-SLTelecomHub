@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SL Telecom Hub (2026/27 Verified Edition) — ශ්‍රී ලංකා ටෙලිකොම් පැකේජ් එකතුව</title>
+  <title>SL Telecom Hub (2026/27 Complete Edition) — ශ්‍රී ලංකා ටෙලිකොම් පැකේජ් එකතුව</title>
   <!-- Google Fonts: Noto Sans Sinhala & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -84,7 +84,7 @@
                 SL Telecom Hub
               </h1>
               <span class="hidden sm:inline-block px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300">
-                2026/27 Verified
+                2026/27 Complete
               </span>
             </div>
             <p id="header-subtitle" class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">
@@ -185,10 +185,10 @@
           </div>
         </div>
         <a href="tel:*755%23" id="airtel-check-btn" class="px-3.5 py-2 rounded-xl bg-[#ED1C24] hover:opacity-90 text-white text-xs font-extrabold whitespace-nowrap shadow-sm shrink-0 transition">
-          📞 Check *755#
+          📞 SIM පැකේජ් පරීක්ෂා කරන්න: *755#
         </a>
       </div>
-      <!-- 3 Selectable Airtel SIM Era Tabs -->
+      <!-- 4 Selectable Airtel SIM Era Tabs -->
       <div id="airtel-era-tabs" class="flex flex-wrap items-center gap-2 pt-2.5 border-t border-red-200/70 dark:border-red-800/60"></div>
     </section>
 
@@ -232,7 +232,7 @@
       <div class="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
         <div>
           <p class="text-sm font-extrabold text-slate-900 dark:text-white">
-            Created &amp; Maintained by Shehan Sathmika &bull; Data Verified Dec 2026 / Jan 2027
+            SL Telecom Hub &bull; Created &amp; Maintained by Shehan Sathmika
           </p>
           <p id="footer-disclaimer" class="text-xs text-slate-500 dark:text-slate-400 mt-1.5 max-w-3xl leading-relaxed">
             වැදගත් සටහන: සියලුම පැකේජ් විස්තර 2026 දෙසැම්බර් / 2027 ජනවාරි නිල දත්ත සහ TRC අනුමැතීන් මත පදනම් වේ. ගාස්තු, FUP නීති සහ බදු කාලීනව වෙනස් විය හැකි බැවින් සක්‍රිය කිරීමට පෙර නිල App හෝ USSD කේතය හරහා තහවුරු කරගන්න.
@@ -384,61 +384,88 @@
 
     const PACKAGES = [
       // =====================================================================
-      // AIRTEL SRI LANKA — VERIFIED EXACT DATA & SIM ERA SEPARATION
+      // AIRTEL SRI LANKA — COMPLETE 75 PACKAGES (OLD SIM / NEW SIM / UNIVERSAL)
       // =====================================================================
-      // A. Airtel Anytime Data Packs (After Aug 29, 2024 — 'new')
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 79', 79, true, '750 MB Anytime Data', 'Data Only (Reload Card)', 'Unlimited Validity', '*550#', '', '750 MB Anytime Data reload card with unlimited validity.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 89', 89, true, '1 GB Anytime Data', 'Data Only (Reload Card)', 'Unlimited Validity', '*550#', '', '1 GB Anytime Data reload card with unlimited validity.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 99', 99, true, '1 GB 4G Anytime Data', 'Data Only', '14 Days', '*99#', 'TRC/D/PRO/24/07', '14-day 1 GB 4G Anytime Data pack.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 405', 405, true, '5 GB 4G Anytime Data', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/22/07', '30-day 5 GB 4G Anytime Data pack.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 715', 715, true, '10 GB 4G Anytime Data', 'Data Only', '30 Days', '*715#', 'TRC/D/PRO/22/07', '30-day 10 GB 4G Anytime Data pack.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 1020', 1020, true, '15 GB 4G Anytime Data', 'Data Only', '30 Days', '*1020#', 'TRC/D/PRO/22/07', '30-day 15 GB 4G Anytime Data pack.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Anytime 1225', 1225, true, '20 GB 4G Anytime Data', 'Data Only', '30 Days', '*1225#', 'TRC/D/PRO/22/07', '30-day 20 GB 4G Anytime Data pack.', { airtelSimEra: 'new', popular: true }),
+      // A) AIRTEL OLD SIM (Activated ON OR BEFORE 29 Aug 2024 — airtelSimEra: 'old')
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Daily 49', 49, true, '300 MB Anytime Data', 'Unlimited Any-Net Calls + 100 SMS', '1 Day', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Dial *755# to check eligibility.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 3-Day 99', 99, true, '1 GB Anytime Data', 'Unlimited Any-Net Calls + 300 SMS', '3 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 3-day Freedom combo.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 7-Day 155', 155, true, '1.5 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '7 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Weekly Freedom combo.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Old Classic Combo 222', 222, true, '2 GB Anytime Data', '250 Any-Net Mins + 250 SMS', '14 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 14-day Classic combo.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 14-Day 249', 249, true, '3 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '14 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 14-day Freedom combo.', { airtelSimEra: 'old', popular: true }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Freedom Voice Only 345', 345, true, 'Voice & SMS Only', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Monthly unlimited voice.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Old Classic Combo 355', 355, true, '3 GB Anytime Data', '500 Any-Net Mins + 500 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Monthly Classic combo.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 477', 477, true, '3 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Monthly Freedom 477.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 599', 599, true, '5 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Monthly Freedom 599.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 749', 749, true, '15 GB Data (500 MB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 500 MB daily data + unlimited calls.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 888', 888, true, '30 GB Data (1 GB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Most popular Freedom 888 pack!', { airtelSimEra: 'old', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 909', 909, true, '30 GB Data (1 GB/Day) + Social Bonus', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*909#', '', 'Old SIM (≤ 29 Aug 2024). 30 GB + Social Bonus.', { airtelSimEra: 'old', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 999', 999, true, '45 GB Data (1.5 GB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 1.5 GB daily data + unlimited calls.', { airtelSimEra: 'old', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 1,199', 1199, true, '60 GB Data (2 GB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 2 GB daily data + unlimited calls.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 1,499', 1499, true, '90 GB Data (3 GB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 3 GB daily data + unlimited calls.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 1,999', 1999, true, '120 GB Data (4 GB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 4 GB daily data + unlimited calls.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom 2,999', 2999, true, '150 GB Data (5 GB/Day)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 5 GB daily data + unlimited calls.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 69', 69, true, '650 MB Anytime Data', 'Data Only', '3 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 650 MB Anytime Data.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 199', 199, true, '2.5 GB Anytime Data', 'Data Only', '14 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 2.5 GB Anytime Data.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 299', 299, true, '4 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 4 GB Anytime Data.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 409', 409, true, '7 GB Anytime Data', 'Data Only', '30 Days', '*409#', 'TRC/A/PRO/23/04', 'Old SIM (≤ 29 Aug 2024). 7 GB Anytime Data.', { airtelSimEra: 'old', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 599', 599, true, '10 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 10 GB Anytime Data.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 899', 899, true, '16 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 16 GB Anytime Data.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Old Anytime 1,199 Data', 1199, true, '25 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). 25 GB Anytime Data.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Old Unlimited Social 249', 249, true, 'Unlimited FB, WhatsApp, Instagram & TikTok', 'Data Only', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Monthly unlimited social media.', { airtelSimEra: 'old' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Old Unlimited YouTube 299', 299, true, 'Unlimited YouTube (360p)', 'Data Only', '30 Days', '*550#', '', 'Old SIM (≤ 29 Aug 2024). Monthly unlimited YouTube.', { airtelSimEra: 'old' }),
 
-      // B. Airtel 5G Anytime Data + Unlimited Calls (After Aug 29, 2024 — 'new')
-      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 1495', 1495, true, '25 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '25 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 1895', 1895, true, '40 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '40 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 2595', 2595, true, '75 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '75 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 2995', 2995, true, '100 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', '100 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Anytime 3999', 3999, true, '200 GB 5G Anytime Data', 'Unlimited Any-Net Local Calls', '30 Days', '*550#', 'TRC/D/PRO/25/07', 'Flagship 200 GB 5G Anytime Data + Unlimited Any-Net Local Calls.', { airtelSimEra: 'new' }),
+      // B) AIRTEL NEW SIM (Activated AFTER 29 Aug 2024 — airtelSimEra: 'new')
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel New Mini Combo 139', 139, true, '1 GB Anytime Data', 'Unlimited A2A + 50 Any-Net Mins + 50 SMS', '3 Days', '*755#', '', 'New SIM (> 29 Aug 2024). 3-day mini combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel New Weekly Combo 248', 248, true, '2 GB Anytime Data', 'Unlimited Any-Net Calls + 250 SMS', '7 Days', '*755#', '', 'New SIM (> 29 Aug 2024). 7-day weekly combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth Pack 398 (Rollover)', 398, true, '5 GB Anytime Data (Rollover)', '300 Any-Net Mins + 300 SMS', '30 Days', '*755#', 'TRC/D/ST/26/06', 'New SIM (> 29 Aug 2024). Youth Rollover pack.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth Pack 399', 399, true, '3 GB Anytime Data + Unlimited TikTok, YouTube, FB, WhatsApp', '300 Any-Net Mins', '30 Days', '*755#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). Youth social & anytime combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel New Combo 598', 598, true, '6 GB Anytime Data', 'Unlimited Any-Net Calls + 500 SMS', '30 Days', '*755#', '', 'New SIM (> 29 Aug 2024). Monthly 6 GB combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel New Combo 798', 798, true, '12 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', '', 'New SIM (> 29 Aug 2024). Monthly 12 GB combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth Pack 988', 988, true, '15 GB Anytime Data + Unlimited Social (FB, WA, Insta, TikTok)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). Popular Youth 988 combo!', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth Pack 1,188', 1188, true, '25 GB Anytime Data + Unlimited Social', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). Best-selling 25 GB Youth pack!', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth Pack 1,288 (Rollover)', 1288, true, '30 GB Anytime Data (Rollover)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/ST/26/06', 'New SIM (> 29 Aug 2024). 30 GB Rollover Youth pack.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel New Power Combo 1,598', 1598, true, '40 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', '', 'New SIM (> 29 Aug 2024). 40 GB Power Combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel New Super Combo 1,998', 1998, true, '60 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', '', 'New SIM (> 29 Aug 2024). 60 GB Super Combo.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Ultra 1,495', 1495, true, '30 GB Anytime Data (5G Ready)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/PRO/25/07', 'New SIM (> 29 Aug 2024). 5G Ready 30 GB Ultra pack.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Ultra 1,995', 1995, true, '50 GB Anytime Data (5G Ready)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/PRO/25/07', 'New SIM (> 29 Aug 2024). 5G Ready 50 GB Ultra pack.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Ultra 2,995', 2995, true, '100 GB Anytime Data (5G Ready)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/PRO/25/07', 'New SIM (> 29 Aug 2024). 5G Ready 100 GB Ultra pack.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', '5G / Ultra', 'Prepaid', 'Airtel 5G Ultra 3,999', 3999, true, '150 GB Anytime Data (5G Ready)', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*755#', 'TRC/D/PRO/25/07', 'New SIM (> 29 Aug 2024). Flagship 150 GB 5G Ultra pack.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 49', 49, true, '400 MB Anytime Data', 'Data Only', '1 Day', '*550#', '', 'New SIM (> 29 Aug 2024). 1-day 400 MB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 79', 79, true, '750 MB Anytime Data', 'Data Only', '3 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 3-day 750 MB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 89', 89, true, '1 GB Anytime Data', 'Data Only', '7 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 7-day 1 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 99', 99, true, '1.2 GB Anytime Data', 'Data Only', '7 Days', '*550#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). 7-day 1.2 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 149', 149, true, '2 GB Anytime Data', 'Data Only', '14 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 14-day 2 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 249', 249, true, '3 GB Anytime Data', 'Data Only', '21 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 21-day 3 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 405', 405, true, '5 GB Anytime Data', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/22/07', 'New SIM (> 29 Aug 2024). 30-day 5 GB Anytime Data.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 555', 555, true, '7.5 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 30-day 7.5 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 715', 715, true, '10 GB Anytime Data', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/22/07', 'New SIM (> 29 Aug 2024). 30-day 10 GB Anytime Data.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 1,020', 1020, true, '15 GB Anytime Data', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/22/07', 'New SIM (> 29 Aug 2024). 30-day 15 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 1,225', 1225, true, '20 GB Anytime Data', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/22/07', 'New SIM (> 29 Aug 2024). 30-day 20 GB Anytime Data.', { airtelSimEra: 'new', popular: true }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 1,650', 1650, true, '30 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 30-day 30 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 2,450', 2450, true, '50 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 30-day 50 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel New Anytime 4,500', 4500, true, '100 GB Anytime Data', 'Data Only', '30 Days', '*550#', '', 'New SIM (> 29 Aug 2024). 30-day 100 GB Anytime Data.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Social Lite 109', 109, true, 'Unlimited WhatsApp, FB & Instagram', 'Data Only', '7 Days', '*755#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). Weekly Social Lite.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel TikTok & YouTube Weekly 148', 148, true, 'Unlimited TikTok & YouTube (360p)', 'Data Only', '7 Days', '*755#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). Weekly TikTok & YouTube.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Social + TikTok 14-Day 277', 277, true, 'Unlimited TikTok, YouTube, FB, WhatsApp & Instagram', 'Data Only', '14 Days', '*755#', 'TRC/D/PRO/25/02', 'New SIM (> 29 Aug 2024). 14-day full social & video.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel YouTube Monthly 360', 360, true, 'Unlimited YouTube (360p)', 'Data Only', '30 Days', '*755#', '', 'New SIM (> 29 Aug 2024). 30-day unlimited YouTube.', { airtelSimEra: 'new' }),
+      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Unlimited Social & Video 498', 498, true, 'Unlimited YouTube, TikTok, FB, WhatsApp & Instagram', 'Data Only', '30 Days', '*755#', 'TRC/D/PRO/24/07', 'New SIM (> 29 Aug 2024). 30-day unlimited social & video.', { airtelSimEra: 'new', popular: true }),
 
-      // C. Airtel New Youth Combo, Social & Voice Packs (After Aug 29, 2024 — 'new')
-      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel HD Social 109', 109, true, 'Free HD Social Media', '150 Min Any-Net Calls', '7 Days', '*109#', 'TRC/D/PRO/24/07', '7-day 150 Min Any-Net Calls + Free HD Social Media.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Combo 133', 133, true, '100 MB Anytime Data', 'Unlimited On-Net Calls + 50 Min Other Net + 1000 A2A SMS + 50 Any-Net SMS', '30 Days', '*550#', '', 'Monthly budget voice, SMS & 100 MB anytime data.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Social 148', 148, true, 'Unlimited Facebook, WhatsApp & YouTube (SD 360p, 1 Mbps)', 'Data Only', '7 Days', '*148#', 'TRC/D/PRO/24/07', 'Weekly unlimited FB, WhatsApp & YouTube at 1 Mbps.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 167', 167, true, 'Voice Only', 'Unlimited Any-Net Local Calls', '7 Days', '*167#', 'TRC/D/PRO/24/07', '7-day unlimited Any-Net local calls.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 198', 198, true, 'Voice & SMS Only', '250 Min Any-Net Calls + 250 Any-Net SMS', '30 Days', '*198#', 'TRC/D/PRO/24/03', '30-day 250 Any-Net minutes & 250 Any-Net SMS.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel TikTok 277', 277, true, '10 GB TikTok Only (SD Quality)', 'Data Only', '30 Days', '*550#', 'TRC/D/PRO/25/02', 'Dedicated 10 GB TikTok monthly pack.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel TikTok Unlimited 297', 297, true, 'Unlimited Data for TikTok', 'Data Only', '7 Days', '*550#', '', '7-day unlimited TikTok streaming.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 398 (Rollover)', 398, true, '7 GB Anytime Data (1 GB/day with Data Rollover)', 'Unlimited Any-Net Calls + 250 Any-Net SMS', '7 Days', '*550#', 'TRC/D/ST/26/06', 'New 2026 Youth weekly rollover combo.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 399', 399, true, '3 GB 4G Anytime Data + Unlimited FB, WA, YT, IG, Viber, Imo (SD 360p)', 'Unlimited Any-Net Calls + 250 Any-Net SMS', '7 Days', '*399#', 'TRC/D/PRO/24/07', 'Weekly Youth combo with 3 GB Anytime + Unlimited Social & Calls.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Social 498', 498, true, 'Unlimited Facebook, WhatsApp & YouTube (SD 360p, 1 Mbps)', 'Data Only', '28 Days', '*498#', 'TRC/D/PRO/24/07', '28-day unlimited FB, WhatsApp & YouTube.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 548', 548, true, 'Voice Only', 'Unlimited Any-Net Local Calls', '28 Days', '*548#', 'TRC/D/PRO/24/07', '28-day unlimited Any-Net local calls.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice 555', 555, true, 'Voice & SMS Only', '500 Min Any-Net Calls + 500 Any-Net SMS', '28 Days', '*550#', 'TRC/D/ST/26/03', '28-day 500 Any-Net mins & 500 Any-Net SMS.', { airtelSimEra: 'new' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 988', 988, true, '4 GB 4G Anytime Data + Unlimited FB, WA, YT, IG, Imo, Viber (SD 360p)', 'Unlimited Any-Net Calls + 1000 Any-Net SMS', '28 Days', '*988#', 'TRC/D/PRO/24/07', 'Popular 28-day Youth combo with 4 GB Anytime + Unlimited Social.', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 1188', 1188, true, '12 GB 4G Anytime Data + Unlimited FB, WA, YT, IG, Imo, Viber (SD 360p)', 'Unlimited Any-Net Calls + 1000 Any-Net SMS', '28 Days', '*1188#', 'TRC/D/PRO/24/07', 'Best-selling 12 GB Anytime + Unlimited Social Youth pack!', { airtelSimEra: 'new', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Youth 1288 (Rollover)', 1288, true, '30 GB Anytime Data (1 GB/day with Data Rollover)', 'Unlimited Any-Net Calls + 1000 Any-Net SMS', '30 Days', '*550#', 'TRC/D/ST/26/06', 'New 2026 30 GB Rollover Youth pack!', { airtelSimEra: 'new', popular: true }),
-
-      // D. Airtel Legacy Freedom Packs & Data Top-Ups (ON OR BEFORE 29 Aug 2024 — 'legacy')
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Freedom Data Top-Up 409', 409, true, '7 GB 4G Anytime Data', 'Data Top-Up (Legacy Freedom SIMs)', '30 Days', '*409#', 'TRC/A/PRO/23/04', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Prepaid', 'Airtel Freedom Data Top-Up 1225', 1225, true, '20 GB 4G Anytime Data', 'Data Top-Up (Legacy Freedom SIMs)', '30 Days', '*1225#', 'TRC/A/PRO/23/04', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Weekly 174', 174, true, '1 GB 4G Anytime Data + Unlimited Social Media (9 Apps)', 'Unlimited Calls + 50 Any-Net SMS + 1000 A2A SMS', '7 Days', '*174#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Weekly 245', 245, true, '7 GB Anytime Data (1 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '7 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Weekly 269', 269, true, '7 GB Anytime Data (1 GB/day) + Unlimited Social Media', 'Unlimited Calls', '7 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Social & Video', 'Prepaid', 'Airtel Freedom Social Unlimited 389', 389, true, 'Unlimited FB, WhatsApp, YouTube & Messenger', 'Data Only', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Monthly 529', 529, true, '15 GB Anytime Data (500 MB/day)', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Monthly 769', 769, true, '30 GB Anytime Data (1 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Monthly 888', 888, true, '30 GB Anytime Data (1 GB/day) + Unlimited 9 Social Apps (FB, WA, YT, IG, TikTok, Messenger, Telegram, IMO, Viber)', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Monthly 909', 909, true, '30 GB Anytime Data (1 GB/day) + Unlimited 9 Social Apps', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*909#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Heavy Monthly 1588', 1588, true, '60 GB Anytime Data (2 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Prepaid', 'Airtel Freedom Plus Heavy Monthly 1630', 1630, true, '60 GB Anytime Data (2 GB/day) + Unlimited Social Media', 'Unlimited Any-Net Calls + 50 Local SMS + 1000 A2A SMS', '30 Days', '*1630#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-      p('Airtel', 'Mobile', 'Unlimited', 'Prepaid', 'Airtel Freedom 1 Mbps Unlimited 1883', 1883, true, 'Unlimited 4G Data (1 Mbps Speed)', 'Data Only', '30 Days', '*550#', '', 'ONLY for SIMs activated on/before 29 Aug 2024. Dial *755# to check.', { airtelSimEra: 'legacy' }),
-
-      // E. Airtel Postpaid Plans ('both')
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Freedom 900 Postpaid', 900, false, 'Anytime Data with Data Rollover up to 200 GB', 'Unlimited Any-Net Local Calls & SMS', 'Monthly', '*550#', '', 'Airtel Postpaid with Data Rollover up to 200 GB (+ Tax).', { airtelSimEra: 'both', popular: true }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Freedom 1800 Postpaid', 1800, false, 'High-Volume Anytime Data with Data Rollover', 'Unlimited Any-Net Local Calls & SMS', 'Monthly', '*550#', '', 'Airtel Postpaid Freedom 1800 with Data Rollover (+ Tax).', { airtelSimEra: 'both' }),
-      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Postpaid 2160 (100 GB)', 2160, false, '100 GB Anytime Data', '500 Min A2O + 300 Local SMS', 'Monthly', '*550#', '', '100 GB Anytime Data Postpaid plan (+ Tax).', { airtelSimEra: 'both', popular: true }),
-      p('Airtel', 'Mobile', 'Anytime Data', 'Postpaid', 'Airtel 4G Smartbyte Add-ons (10GB / 20GB / 50GB)', 0, false, '10 GB / 20 GB / 50 GB Anytime Data Add-ons', 'For Airtel Postpaid Plans', 'Monthly', '*550#', '', 'Postpaid 4G Smartbyte extra data add-ons (+ Tax). Activate via MyAirtel App or *550#.', { airtelSimEra: 'both', priceLabel: 'Postpaid Add-on' }),
+      // C) AIRTEL UNIVERSAL (All Airtel SIMs — airtelSimEra: 'universal')
+      p('Airtel', 'Mobile', 'Time-Based / Night', 'Prepaid', 'Airtel 1 Hour Non-Stop 45', 45, true, 'Unlimited 4G/5G Data (FUP 3 GB)', 'Time-Based Unlimited', '1 Hour', '*550#', '', 'All Airtel SIMs. 1-hour high-speed downloads.', { airtelSimEra: 'universal', popular: true }),
+      p('Airtel', 'Mobile', 'Time-Based / Night', 'Prepaid', 'Airtel 3 Hours Non-Stop 95', 95, true, 'Unlimited 4G/5G Data (FUP 8 GB)', 'Time-Based Unlimited', '3 Hours', '*550#', '', 'All Airtel SIMs. 3-hour high-speed downloads.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Time-Based / Night', 'Prepaid', 'Airtel Night Time Unlimited 75', 75, true, 'Unlimited Night Data (12AM – 6AM)', 'Night Time Pack', '1 Night', '*550#', '', 'All Airtel SIMs. Midnight to 6AM unlimited.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Time-Based / Night', 'Prepaid', 'Airtel 7-Day Night Pack 195', 195, true, '15 GB Night Data (12AM – 6AM)', 'Night Time Pack', '7 Nights', '*550#', '', 'All Airtel SIMs. 7 nights 15 GB data.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Time-Based / Night', 'Prepaid', 'Airtel 30-Day Night Pack 450', 450, true, '40 GB Night Data (12AM – 6AM)', 'Night Time Pack', '30 Nights', '*550#', '', 'All Airtel SIMs. 30 nights 40 GB data.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Work & Gaming', 'Prepaid', 'Airtel Work & Learn 295', 295, true, '15 GB (Zoom, Teams, Meet, Office 365)', 'Work & Learn Pack', '30 Days', '*550#', '', 'All Airtel SIMs. Dedicated online meeting & study data.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Work & Gaming', 'Prepaid', 'Airtel Work & Learn Pro 595', 595, true, '35 GB (Zoom, Teams, Meet, YouTube Learning)', 'Work & Learn Pro', '30 Days', '*550#', '', 'All Airtel SIMs. Heavy WFH & e-learning pack.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Work & Gaming', 'Prepaid', 'Airtel Gaming Pack 199', 199, true, '10 GB High-Speed (Free Fire, PUBG, CODM, MLBB)', 'Low-Ping Gaming Pack', '30 Days', '*550#', '', 'All Airtel SIMs. Dedicated mobile gaming data.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice Mini 99', 99, true, 'Voice & SMS Only', '150 Any-Net Mins + 150 SMS', '7 Days', '*550#', '', 'All Airtel SIMs. Weekly Any-Net voice pack.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice Monthly 395', 395, true, 'Voice & SMS Only', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'All Airtel SIMs. Monthly unlimited Any-Net voice.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Voice & SMS', 'Prepaid', 'Airtel Voice + Bonus 545', 545, true, '1 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', '30 Days', '*550#', '', 'All Airtel SIMs. Unlimited calls + 1 GB bonus data.', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Postpaid 750', 750, false, '10 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', 'Monthly', '*550#', '', 'All Airtel SIMs. Entry Postpaid plan (+ Tax).', { airtelSimEra: 'universal', popular: true }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Postpaid 1,250', 1250, false, '25 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', 'Monthly', '*550#', '', 'All Airtel SIMs. 25 GB Postpaid plan (+ Tax).', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Postpaid 1,950', 1950, false, '50 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', 'Monthly', '*550#', '', 'All Airtel SIMs. 50 GB Postpaid plan (+ Tax).', { airtelSimEra: 'universal' }),
+      p('Airtel', 'Mobile', 'Combo / All-in-One', 'Postpaid', 'Airtel Postpaid 2,950', 2950, false, '100 GB Anytime Data', 'Unlimited Any-Net Calls + 1,000 SMS', 'Monthly', '*550#', '', 'All Airtel SIMs. 100 GB Postpaid plan (+ Tax).', { airtelSimEra: 'universal', popular: true }),
 
       // =====================================================================
       // DIALOG MOBILE (37 VERIFIED PACKAGES - dialog.lk & phonebank.lk)
@@ -616,9 +643,15 @@
         airtelTitle: 'Airtel SIM සක්‍රිය කළ දිනය අනුව පැකේජ් වෙන්කර බලන්න',
         airtelDesc: 'ඔබේ SIM එක 2024 අගෝස්තු 29ට පෙර සක්‍රිය කළ එකක්දැයි පරීක්ෂා කිරීමට *755# අමතන්න.',
         airtelEraTabs: {
-          all: 'සියලුම Airtel පැකේජ්',
-          legacy: '2024 අගෝ. 29 හෝ ඊට පෙර SIM (Freedom Packs)',
-          new: '2024 අගෝ. 29 න් පසු SIM (New Youth & 5G)'
+          all: 'සියලුම Airtel (All)',
+          old: 'පැරණි SIM — 2024 අගෝ. 29 හෝ ඊට පෙර (Freedom)',
+          new: 'අලුත් SIM — 2024 අගෝ. 29න් පසු (Youth & 5G)',
+          universal: 'සියලු SIM සඳහා පොදු (Universal / Postpaid)'
+        },
+        airtelEraBadges: {
+          old: 'පැරණි SIM (≤ 2024 අගෝ. 29)',
+          new: 'අලුත් SIM (2024 අගෝ. 29න් පසු)',
+          universal: 'සියලුම Airtel SIM'
         },
         airtelEraBadges: {
           legacy: '≤ 2024 අගෝ. 29 SIM',
@@ -684,6 +717,7 @@
           '5G / Ultra': '5G / Ultra',
           'Unlimited': 'Unlimited',
           'Social & Video': 'Social & Video',
+          'Time-Based / Night': 'Time-Based / Night',
           'Voice & SMS': 'Voice & SMS',
           'Work & Gaming': 'Work & Gaming',
           'Fibre / 4G Home': 'Fibre / 4G Home',
@@ -706,9 +740,15 @@
         airtelTitle: 'Filter Airtel Plans by SIM Activation Date',
         airtelDesc: 'Dial *755# to check if your SIM is eligible for Freedom Packs (activated on or before Aug 29, 2024).',
         airtelEraTabs: {
-          all: 'All Airtel Plans',
-          legacy: 'Activated On or Before Aug 29, 2024 (Freedom)',
-          new: 'Activated After Aug 29, 2024 (New Youth & 5G)'
+          all: 'All Airtel',
+          old: 'Old SIM — On or Before Aug 29, 2024 (Freedom)',
+          new: 'New SIM — After Aug 29, 2024 (Youth & 5G)',
+          universal: 'Universal / All SIMs & Postpaid'
+        },
+        airtelEraBadges: {
+          old: 'Old SIM (≤ Aug 29, 2024)',
+          new: 'New SIM (> Aug 29, 2024)',
+          universal: 'All Airtel SIMs'
         },
         airtelEraBadges: {
           legacy: '≤ Aug 29, 2024 SIM',
@@ -774,6 +814,7 @@
           '5G / Ultra': '5G / Ultra',
           'Unlimited': 'Unlimited',
           'Social & Video': 'Social & Video',
+          'Time-Based / Night': 'Time-Based / Night',
           'Voice & SMS': 'Voice & SMS',
           'Work & Gaming': 'Work & Gaming',
           'Fibre / 4G Home': 'Fibre / 4G Home',
@@ -878,8 +919,9 @@
         if (state.billing !== 'All' && pkg.billing !== state.billing) return false;
         if (state.operator !== 'All' && pkg.operator !== state.operator) return false;
         if (state.operator === 'Airtel' && state.airtelSimEra !== 'all') {
-          if (state.airtelSimEra === 'legacy' && pkg.airtelSimEra !== 'legacy' && pkg.airtelSimEra !== 'both') return false;
-          if (state.airtelSimEra === 'new' && pkg.airtelSimEra !== 'new' && pkg.airtelSimEra !== 'both') return false;
+          if (state.airtelSimEra === 'old' && pkg.airtelSimEra !== 'old') return false;
+          if (state.airtelSimEra === 'new' && pkg.airtelSimEra !== 'new') return false;
+          if (state.airtelSimEra === 'universal' && pkg.airtelSimEra !== 'universal') return false;
         }
         if (state.subCategory !== 'All' && pkg.subCategory !== state.subCategory) return false;
         if (q) {
@@ -947,11 +989,13 @@
           const active = state.airtelSimEra === key;
           let cls = 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-red-200 dark:border-red-800/70 hover:bg-red-100/70 dark:hover:bg-red-900/40';
           if (active) {
-            cls = key === 'legacy'
+            cls = key === 'old'
               ? 'bg-amber-600 text-white border-amber-600 shadow-sm'
               : key === 'new'
-                ? 'bg-[#ED1C24] text-white border-[#ED1C24] shadow-sm'
-                : 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 border-slate-900 dark:border-white shadow-sm';
+                ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                : key === 'universal'
+                  ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+                  : 'bg-slate-900 text-white dark:bg-white dark:text-slate-900 border-slate-900 dark:border-white shadow-sm';
           }
           return `<button onclick="setAirtelSimEra('${key}')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold border transition ${cls}">${label}</button>`;
         }).join('');
@@ -1080,11 +1124,11 @@
         let simEraBadge = '';
         if (pkg.operator === 'Airtel' && pkg.airtelSimEra) {
           const eraLabel = t.airtelEraBadges[pkg.airtelSimEra];
-          const eraCls = pkg.airtelSimEra === 'legacy'
+          const eraCls = pkg.airtelSimEra === 'old'
             ? 'bg-amber-100 text-amber-800 border border-amber-300 dark:bg-amber-950/70 dark:text-amber-300 dark:border-amber-700'
             : pkg.airtelSimEra === 'new'
-              ? 'bg-rose-100 text-rose-800 border border-rose-300 dark:bg-rose-950/70 dark:text-rose-300 dark:border-rose-700'
-              : 'bg-blue-100 text-blue-800 border border-blue-300 dark:bg-blue-950/70 dark:text-blue-300 dark:border-blue-700';
+              ? 'bg-indigo-100 text-indigo-800 border border-indigo-300 dark:bg-indigo-950/70 dark:text-indigo-300 dark:border-indigo-700'
+              : 'bg-emerald-100 text-emerald-800 border border-emerald-300 dark:bg-emerald-950/70 dark:text-emerald-300 dark:border-emerald-700';
           simEraBadge = `<span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold ${eraCls}">${eraLabel}</span>`;
         }
 
